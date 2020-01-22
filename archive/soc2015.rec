@@ -1,0 +1,475 @@
+# soc2015.rec - Database for the GNU Summer Of Code.
+#
+#
+# This file contains the list of projects/ideas and mentors that are
+# part of the GNU application for SoC 2015.
+#
+# Types of records stored in this file:
+#
+#     Project -> GNU package participating in the SOC.
+#     Mentor  -> Mentor for one or more projects.
+#     Student -> Student participating in SOC under GNU.
+#
+# For inquiries about this file please contact summer-of-code@gnu.org.
+
+%rec: Project
+%key: Name
+%mandatory: Description
+%doc: GNU package contributing ideas for the SOC 2014.
+%type: EssentialSlots,DesiredSlots int
+%summary: Name
+%type: When date
+%type: Status enum FOO BAR BAZ
+
+Name: gnucap
+Description:
+EssentialSlots: 0
+DesiredSlots: 0
+
+Name: wget
+Description:
+EssentialSlots: 3
+DesiredSlots: 3
+
+Name: Guile
+Description:
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: Kawa
+EssentialSlots: 0
+DesiredSlots: 0
+
+Name: GNUnet
+Description: 
++ GNUnet is a framework for secure peer-to-peer networking that does
++ not use any centralized or otherwise trusted services. Our
++ high-level goal is to provide a strong free software foundation for a
++ global network that provides security and in particular respects
++ privacy.
+EssentialSlots: 2
+DesiredSlots: 2
+
+Name: taler
+Description: 
++ taler is a GNUnet subproject.
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: hurd
+Description: 
++ The GNU Hurd is the GNU project's replacement for the Unix kernel. It
++ is a collection of servers that run on the Mach microkernel to
++ implement file systems, network protocols, file access control, and
++ other features that are implemented by the Unix kernel or similar
++ kernels (such as Linux).
+Contact: bug-hurd@gnu.org
+EssentialSlots: 2
+DesiredSlots: 2
+
+Name: Guix
+Description:
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: XaoS
+Description: 
++ GNU XaoS is a fast portable real-time interactive fractal zoomer.
++ It displays the Mandelbrot set (among other escape time fractals) and
++ allows you to zoom smoothly into the fractal. Various coloring modes 
++ are provided for both the points inside and outside the selected set.
++ In addition, switching between Julia and Mandelbrot fractal types and
++ displaying planes is provided.
+Contact: kovzol@matek.hu
+
+Name: classpath
+Description: 
++ GNU Classpath is a project to create free core class libraries for use
++ with virtual machines and compilers for the java programming
++ language. Many of the Classpath developers
++ also work on IcedTea / OpenJDK.
+Contact: bug-classpath@gnu.org
+EssentialSlots: 0
+DesiredSlots: 0
+
+Name: LibreDWG
+Description: 
++ GNU LibreDWG is a free C library to handle DWG files.
++ It aims to be a free replacement for the OpenDWG libraries.
++ DWG is the native file format of AutoCAD.
+Contact: libredwg@gnu.org
+
+Name: mediagoblin
+Description: 
++ GNU MediaGoblin is a decentralized web based media publishing system
++ for audio, images, video, and more.  The project is written in Python.
+Contact: press@mediagoblin.org
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: octave
+Description: 
++ GNU Octave is a high-level interpreted language, 
++ primarily intended for numerical computations. 
+Contact: octave-maintainers@gnu.org
+EssentialSlots: 3
+DesiredSlots: 3
+
+Name: GNUstep
+Description: 
++ GNUstep is a console, desktop and web application development
++ framework for development using Objective-C. It is based on OPENSTEP
++ specification, and is today interested in achieving compatibility
++ with Apple's Cocoa set of frameworks.
++ 
++ GNUstep consists of gnustep-base (classes for strings, arrays,
++ dictionaries, timers, sockets, et al), gnustep-gui (classes
++ for windows, buttons, textboxes, et al), gnustep-make (a build
++ system) as well as an assortment of development utilities and
++ bonus libraries.
+Contact: discuss-gnustep@gnu.org
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: LilyPond
+Description: 
++ LilyPond is a music engraving program, devoted to producing
++ the highest-quality sheet music possible. It brings the aesthetics
++ of traditionally engraved music to computer printouts.
+Contact: lilypond-devel@gnu.org
+EssentialSlots: 1
+DesiredSlots: 2
+
+%rec: Mentor
+%key: Id
+%mandatory: Project
+%type: Project rec Project
+%confidential: Phone AltEmail
+
+Id: darnir
+Name: Darshit N. Shah
+Email: darnir@gmail.com
+AltEmail: encrypted-yJyPLKVI46d5HRipgnriLNarThV5VJzq4OG94HA3QDR51DCX
+Phone: encrypted-ExfCd2Ov8A1s93rCrLaE0WLdZ7I=
+Project: wget
+
+Id: grothoff
+Name: Christian Grothoff
+Email: grothoff@gmail.com
+Phone: encrypted-lR2I/6vOm+QFwPK62ng955S/EjtHhukDb3bWjTowWKSsfieZ
+Project: GNUnet
+Project: taler
+Project: libmicrohttpd
+Project: libextractor
+
+Id: gscrivano
+Name: Giuseppe Scrivano
+Email: gscrivano@gnu.org
+Project: wget
+
+Id: sds
+Name: Sam Steingold
+Email: sds@gnu.org
+AltEmail: encrypted-w5HNICSypgh2fywHFVfCNFG78Q4fZCs4UZ12gSGd2wC4QVim
+Phone: encrypted-y7BKOeexEUYESc8XRr5cjzrLW58=
+Project: clisp
+
+Id: chrisfriedt
+Name: Chris Friedt
+Email: chrisfriedt@gmail.com
+AltEmail: encrypted-Pd+xTZus3LotLZ9CHQ65qxdbmG4ceBDETnqkSAHGSayDYgmG
+Phone: encrypted-Ek1x44VqdX+1Pi8f12g9vnvB7Pk8uUSSkPJqESmqPXxaLMcU
+Project: classpath
+
+Id: civodul
+Name: Ludovic Courtès
+Email: ludo@gnu.org
+AltEmail: encrypted-eg7pBh/f7cxYQ5Hp01UovMOqLEtLOi6k9a4mH9i4oWYPI7uA
+Phone: encrypted-m6vbHZiGfxlKqdAdnWwmvIaAx/F6DrWYcWwkzxRAoZnDrwUk
+Project: guix
+Project: dmd
+Project: guile
+
+Id: per_bothner
+Name: Per Bothner
+Email: per@bothner.com
+Phone: encrypted-MAxzsMHvr09HfeIG4Hpg7C4vrJY=
+Project: kawa
+
+Id: jrh
+Name: Jamison Hope
+Email: jrh@theptrgroup.com
+AltEmail: encrypted-uIsv2swOGt7rS2TxHpngTIqKFtSSS6+75fGoCFYio+BuK0m+
+Phone: encrypted-4o8dXof9fwc89kDHxOcgPDWKBo0=
+Project: Kawa
+
+Id: sthibaul
+Name: Samuel Thibault
+Email: samuel.thibault@gnu.org
+AltEmail: encrypted-WtTZrFf34pQeTwF5h4w763jLooFKYSZHExgzYbz4hjoKPDQ0
+Phone: encrypted-AASvD87ujpEeFqRVPuGP+w97EeATu/ISI2nu+Xu8cJyLHMIW
+Project: hurd
+Project: xboard
+
+Id: ueno
+Name: Daiki Ueno
+Email: ueno@gnu.org
+AltEmail: encrypted-qz4C2xwxvMiEDzQQY1tDTX15XgN5e3zMIn+rBW5tpV8GEkbX
+Phone: encrypted-gAPjJC2oIgY8tX3d65uMNs+L8LQ=
+Project: gettext
+
+Id: kovzol
+Name: Zoltan Kovacs
+Email: kovzol@matek.hu
+AltEmail: encrypted-E+L1zreKMLyAwTTmPMSEcffchoihwuBTb/tH1nJw2mjZSNWh
+Phone: encrypted-1OHGBYVw6JEqbOZRns5la9BIULkCLYkLgbtC/g2/g575ivmU
+Project: XaoS
+
+Id: nirkrakauer
+Name: Nir Krakauer
+Email: nkrakauer@ccny.cuny.edu
+AltEmail: encrypted-fyW/gE0hReYzdtLmaFZ4cpzRXDsb8Fhz1OQtfZjvR9bS4hfV
+Phone: encrypted-/6ssiZF6Tlc7nEnPt/q4ruYByEA=
+Project: octave
+
+Id: carandraug
+Name: Carnë Draug
+Email: carandraug@octave.org
+AltEmail: encrypted-6ztfCGaE+P048ZbTSmxHZfzVss99P6kqlk2GunQ6odkxCDmV
+Phone: encrypted-D+qIa27VevbcDw7ZyNBLd58c0difY0wGleyLlAR/OHOJbAHa
+Project: octave
+
+Id: fhgpqf8h
+Name: Al Davis
+Email: ad211@freeelectron.net
+AltEmail: encrypted-VzNY9J22P6piQ+/8E2zeuGGHPOpf+6l/3lZSQJpoK2BbmFsS
+Phone: encrypted-FpOjPTIAQsrOGSpRZisVL7jWWv58jq3Bm1v85cr7ygcpfl66
+Project: gnucap
+
+Id: krista_grothoff
+Name: Krista Grothoff
+Email: krista@gnunet.org
+AltEmail: encrypted-Ax0m80M+/KlIBedzTo/9L8eY2XQbO7UC1SCibk49OxA6JaA/
+Phone: encrypted-g8Xnf/Y9wVpHsLZDiQA/8FLRPJblCSSyVQIJhGDsMlFHnTG0
+Project: gnunet
+
+Id: rbraun
+Name: Richard Braun
+Email: rbraun@sceen.net
+Phone: encrypted-SaP8NVdAcfa0VR9dm6q0TAOqajo=
+Project: hurd
+
+Id: cwebber
+Name: Christopher Allan Webber
+Email: cwebber@dustycloud.org
+AltEmail: encrypted-Xtl7IxE4BHmwb8OK00uhPxP2A9itNkx3b+0TYxvvr4NLTi2u
+Phone: encrypted-HMvn2dhKLQGTQ0L18s6QfWmp3xE=
+Project: mediagoblin
+
+Id: bretonium
+Name: Boris Bobrov
+Email: breton@cynicmansion.ru
+AltEmail: encrypted-SxCjaMAuAaEnfKutHmdC7YjawNZ46VXvhUxeV2vW+2ElDzBj
+Phone: encrypted-FlRGxN0mw0qsa0hHCmgDjmTvans=
+Project: mediagoblin
+
+Id: ivucica
+Name: Ivan Vučica
+Email: ivan@vucica.net
+AltEmail: encrypted-YEofCFyZJ9QhJsWiyY044CGt+EplFwOvuathjLz+dgFSAR7p
+Phone: encrypted-iX/v0m8YMJAPM9sp/zCpye9FdZ6itZlPEFHRqZLWFOOhzGpH
+Project: gnustep
+
+Id: janek_warchol
+Name: Janek Warchoł
+Email: janek.lilypond@gmail.com
+AltEmail: encrypted-nCvMPEmhG3GUx6dKTt2xbzi8qd4Zc8PW/p+qHCKQbYRvNKPJ/MJYzLtYdIU+0JZXqC8KQQ==
+Phone: encrypted-d/UEY00GFH7Zchp6s4wIdJxdNggh+KNMRih6Th4JO0YH8s11
+Project: LilyPond
+
+Id: bartpolot
+Name: Bartlomiej Polot
+Email: bart.polot@gmail.com
+AltEmail: encrypted-5dUamQWQ1caeTLU1SnSbT9S6rClo9xhi6ZsJOwZ4QDGLEFf7
+Phone: encrypted-BYIL6VgliD+eb9CPSvkGmgD6Cly3Uj+s3HtN4lNmdNSQDyAy
+Project: GNUnet
+
+Id: neugens
+Name: Mario Torre
+Email: neugens.limasoftware@gmail.com
+Phone: encrypted-WMFGYZpDjHu61BqWyr3SL8mxUY66PHGWvFluek+8eSz7wx7x
+Project: GNU Classpath
+
+Id: juanpi
+Name: Juan Pablo Carbajal
+Email: ajuanpi+dev@gmail.com
+AltEmail: encrypted-JoEEvYB9Pz7Wt0b1Bd7VUgzfAijKCrvdGCW0Tri2wHE3evQA
+Phone: encrypted-cnxzR5aP69as7UuWMv/v5rtfXZ8=
+Project: octave
+
+Id: rockdaboot
+Name: Tim Ruehsen
+Email: tim.ruehsen@gmx.de
+Phone: encrypted-riagmeMSgw/oNqLcWKnd83x4YKDKkMCakJ1HAUlQij1+DuHB11Ob7iLPUHItKO+9Jlo9RA==
+Project: wget
+
+Id: tschwinge
+Name: Thomas Schwinge
+Email: thomas@schwinge.name
+AltEmail: encrypted-Xu/hN7B4ixnHvAoq+IA1mnY5FL/9erdEcRe9yoNw0x/gnlJH
+Phone: encrypted-EJvqE4LmT2EvilQUtcLwPpmjOftAeTg72ciFny+c9VA3LzXD
+Project: hurd
+
+Id: caliari
+Name: Marco Caliari
+Email: marco.caliari@univr.it
+Phone: encrypted-bLJkrSiXwvMJLuRnnAZAjrOSDf7LAwoL3vu88IU7lG8z1Ny0
+Project: octave
+
+Id: mwachs
+Name: Matthias Wachs
+Email: wachs@net.in.tum.de
+AltEmail: encrypted-tAsKwxqLS54vhPlDA7dT8W9Z3IiBHYFhKm+VxGThmNXVQTit
+Phone: encrypted-iwUIn9h0jtcbGmjDUZM8nSEAzUMPJ7mGHUiJNneC7WJWQDtz
+Project: gnunet
+
+Id: fred_gnustep
+Name: Fred Kiefer
+Email: fredkiefer@gmx.de
+Phone: encrypted-0pujiNZee412+kEPMDWCd1+D7tGXnu7QG0TNhUYEvyAF0EVT
+Project: GNUstep
+
+Id: wingo
+Name: Andy Wingo
+Email: wingo@pobox.com
+Phone: encrypted-mmEDZSsLuXAuOgLoL3zWmMtUEPs+y2YGanmB687WlGmxfq5a
+Project: Guile
+
+Id: dak
+Name: David Kastrup
+Email: dak@gnu.org
+Phone: encrypted-bwIkARGgjn14fsXRl5NQgfVInwT2H/WrDuOY7VaLJ85CEhGR
+Project: GNU LilyPond
+
+%rec: Student
+%key: Email
+%type: Email email
+%type: Mentor rec Mentor
+%type: Project rec Project
+%confidential: Name Email URL
+
+Email: encrypted-fRp8fWL0ytIZoMkwDNhCsiDrbhTtlKUUb+R1sq+uQvIyi0aneU0rp2raSFqYLpUrVdqxZg==
+Name: encrypted-/0eC8+yNqo8HgmhvK1vxpXQbzWnKPAbkx85NVj5XR40+7vNo
+URL: encrypted-/44G4ElJJlecSIB8XXe2yqbcAuClZVsa/6lvoWtUh7k8F8ljHV26ch4eI3V2Q3TpjF+G7GYWsPLg5RQUlE2U4xjmFXt5ZrLnl4vztOeUgmArxmSRUB5F3aWa0xZVc3TsW47ju0vxIc2dB5vQRCJJOWRGCiY=
+Mentor: rbraun
+Project: hurd
+
+Email: encrypted-cws9zWR10eqtfiw0TWVN3OC9X7u5+dhN0C8xtUnMll1yYqAg
+Name: encrypted-RMVSKLjCQi1Tk6NvKuXd3nbi8Aw=
+URL: encrypted-mGn3cLZ+53/fP9FriO6N+C4cPkhrpeWPv40PL8kBP0Qp7RuPRuVaD2XeZpfoDKISI2ziBqdF4pgRP4Kf+mPVYSPhUsnc4XJjfYZJKM3hRM6st+kzVlR3u3VGVWNnS8gQWTGPfz0s8KdRIYPzT+fGrjGdKaY=
+Mentor: civodul
+Mentor: sthibaul
+Project: hurd
+
+Email: encrypted-OVj6w1+M6ltOmy6zx6EIyoZ0LFX+dTetPGp67rYhpSaZa9vm
+Name: encrypted-oPw9B+H4saNUXkQVdp/Ze0E+ojgWbDlTLQG5tHf9gd9MPvVQ
+URL: encrypted-UESFwhaDDdeTUS0vBolxZZTAoQ7avOgsb6AHf18HKi7tOiaorPBEgvkRPOEYBMqRLsEOapZiY/pSzAyVbKUOhw9pFBveXZx4QjgHHvId+raJv64lO7EFwRcEveQGCYdlEmshAu9DHuDO2Uf0GU1/HuGrqko=
+Mentor: grothoff
+Project: taler
+
+Email: encrypted-C2wrW2mO0BLfqGYyDryH8xgxp42xVhbllL/+k3mk+6VzxtHx
+Name: encrypted-LS4vExZaMo67Rj1NbbNlmXZyRLQ=
+URL: encrypted-Tgee84Hon7Z8KJaAJubzxN7RO3CK9sD5DqhZS/Tzbrm/iG9t7kMjFyt6WJHiLeuO3Uu+7BUIdXr1mR7CjDVUYSnsssj4CtKOwxmOtJc2ea+WqY0/rEPJ5Upf9++2w+Dv1OqMqg==
+Mentor: wingo
+Project: Guile
+
+Email: encrypted-2GfW4/UlbKwqL/IoTwC/ImytZ/Nz46Ht4hVokFOmW4pl+X/8
+Name: encrypted-VIpagrvUzlkBJG7C+tn1zv3Fuqs=
+URL: encrypted-Yq8Q4KaPEXwM+93OIo3pOJEzUWO0kRjSOK+1v+n1BDzBgBj/3hysfHmjZE1EGav7BwKxaFAtPMdDkQN2HlI3skoTGB5SLylgECrE08wITbVzaBBQAyLR6soxkJ7eskwftwVgbMVyXn4zhWVoZKaA6l/PTOE=
+Mentor: civodul
+Project: Guix
+
+Email: encrypted-eSoexkoTMUNTntUSzdCXpadPDcDLYNKT578mOG+wKTZhmb7j
+URL: encrypted-qq5GaPrbMMuLnd896kOxefDGMM6v7aPSjsQy0tLXEIu52GsI7IvctZXLWL4qXpsF6lB3Au4irzdSARi16U0ZDZ2yFjIiR5WrZtDaksiqYvELar+I1sFaNirw4TegUisazV3wknkB7jkvZjlv4GfTJzWAC14=
+Name: encrypted-Kl0CC8wEjiVw9OgrsOy2+z2EGQJ0y0/fhdbQMXmDo/EF0OWm
+Mentor: bartpolot
+Mentor: mwachs
+Mentor: civodul
+Project: Guix
+
+Email: encrypted-D7xRyT4/PyU5Fcjwg3K8KMWCHzMGg3/M+TM0edVvA3Yp+ALV
+URL: encrypted-iOs3Dn3lAC+CRJACRkFNp05KB6wqXW/0izIRXr/chJF68T6/FrR2dFruNDzVCvU8yQqZicKqIvl33xRUd5+28HrKlfLW2Vio8sxR4eOvO7I0DFcJtNn+0wmpNkULeUjg6oBamYQI+MzksPkuQ+q0eeDYvdE=
+Name: encrypted-whaiAeutGNaWEX++sQFcvG636kOwDZgdkUwjcq9TYyjMMh/k
+Mentor: caliari
+Mentor: carandraug
+Project: octave
+
+Email: encrypted-sX01yRcmPTHSCCl3v2GBZrAR1lMoSFB71fpBQpnSFCZmPyEw
+Name: encrypted-l7IBvaeT5E82TFM0k0BVEj0oUEM=
+URL: encrypted-/Vyd5nqDBXIUOAtFTmDEZw3hm5uXgJw3CVnCzKTkrOrpNbJc7ZxorLNqHr+mbWuSuCqXv/xxYGEhvcPp1erD+fchbfstrU4coOwrqxEfJ3l5d/N/vWS/iC5hmGFgI6mu4AsFDnjXYYr5HIFY6I6SSkeabHg=
+Mentor: juanpi
+Project: octave
+
+Email: encrypted-MoDTz4IrKKtgKhAtmQ4vD/auyZu++vNhBR3TmmtpH3P2+XHx
+Name: encrypted-4/mmWBQFvlb+E/BzBrnpTxVb5rQ=
+URL: encrypted-SqtXHFSZkniNYRLcSs40wQUIDaAM9QlB5a9u3sCroZ6MQW7qavO7rKO9nExnH0gQ9rvcEj3XsbKcBeXj3UjUtPBRNd5itU+rPMOUmrndKVGC0yy+2dDxVKxb1wv/G6A2tvjw4RMFQ3QNcBCeFsv2DmIsS5w=
+Mentor: nirkrakauer
+Project: octave
+
+Email: encrypted-TD3q+clXWtCHSdz1670OaHXxFcaZjL3N4J7AWUQh79+bB0KZ
+Name: encrypted-c8cs/qfW/p6Dyg8IRlvfCoXpPfU=
+URL: encrypted-cLWoQhgwbWRjJOcCptydCGPSiXDrtObiArOxxz/PJEma0xCbPeWKwi5OnOE1W9EAbV7guBZpddgdtEuPa3jsCaF23Mdz8NISGYW8HP2tftamahflcyP+uH98ozTdbzutO0SBIhV66d09iguvYi9otA/f3Dc=
+Mentor: ivucica
+Project: GNUstep
+
+Email: encrypted-b3zzlVKNQq37LUmPNfPgECzLki9ymFWBc+88qk14dAETzHAg
+Name: encrypted-sBJCy0vyBU+IiN8SuW3/CBID/yP03gdFk0k6s4erRRdGaJDi
+URL: encrypted-fherXHzEL2cSZ35x678eLZlVGFtXOV0rzABWA9EvMjXDnjRXeu7eGnYow6PP0oRjVcFS1NpJnLKcPOtWrJkk8aVayTz4g+8+LEIGrYv7LkJLlacDGTY5ctiW9SKizWcZisi+nYr+n5BO8r4E35pSN0nnxTc=
+Mentor: bretonium
+Mentor: cwebber
+Project: mediagoblin
+
+Email: encrypted-RE8rYVMLq/B4N+0w76LrsKqcx9qF2qE2QdXcmiA+OClYBadH
+Name: encrypted-35JE6io7zMQp0bvosIbQyHOVOk4+YpJNGFxQHWLjKR/zDbWS
+URL: encrypted-8J7571T9ugz6arEwiVhOenkZGQyfFAtdqWwlBDF7H+O9rufuTDP6WzCyXMf1Pz6AVi9vNMIDcZhcl6DJhQVbfa6TSNqYiEUPFKfVoWNzWTi51qibTjZg74VgAjl6KOTy8qqLLYbWqOr5zSs9ofhgYVjC9Rs=
+Mentor: krista_grothoff
+Project: gnunet
+
+Email: encrypted-FuHQZY9g3PkeItxxK0LsI90UZRZ/jALWV1CCnQLuB4wuLtWl
+Name: encrypted-TOsQ7w6M7iNn7NjKSuXO9fpGo7M=
+URL: encrypted-TIPBSAEWCwvSdP11HgOeBj7cCsMySBaj3tsCR1uP9hxpqWaLPymOLLbl0vCkwdoHDq47jru2DZAQqEI4BbMiOYy0QAjRZ0YTHZqu23kp2LNJokOpZ/7zlM2Yi6/d4eEuRW8XgUscjM6E2AFPMCnlS4lmRJk=
+Mentor: mwachs
+Project: gnunet
+
+Email: encrypted-fS1i+Aqi3FlV8E+YlvTF6mfiFusbj+UOZzDK6SRMB/x8kx3M
+Name: encrypted-w5R1Eua3Bjc49D8FfJrY5fH8GTl8PIi6UmhXFagENa4avjlG
+URL: encrypted-uZVUEQsYVU/+NSk14qM2kM01uLJn9rGYLs40+LB2bulke6n+bHpRbML1TvhjgQ90cx0Vo2H1UV4VpG1ZN/E+B4vNXEOujA/yySxJeHZi/y/nKG9me9ZQ+jOn29l7N/SLBu3j5Q0Qq6/zPRpTtWjDIQhHiDY=
+Mentor: rockdaboot
+Project: wget
+
+Email: encrypted-7FadB2z7mu5R79ieX6qpK7uDm8loLMRQC77MGx/oy3Jqw0ip
+Name: encrypted-oS0NvsIHzqbuxiYE/f6UqEdBMUvM/V4t/+XAqcIVAYWmecYX
+URL: encrypted-/H64I3g17lsdiVPLxoUD2+eQffmT0JXsX3t5UupMBA5ZGf68bdIK3uzdP5nh2mEiI16RJnYm2KPNqxkB2KmtXA7XRCusVJiNepqm+DXudgBSpxwDF2tQwf7E1e3wK2AdmRGnaWbLDqiAWhfmT5ZaH8O8FbQ=
+Mentor: gscrivano
+Projcet: wget
+
+Email: encrypted-xg5ApdsI+LQlHkBlT6DBz0Nmqcgg1ffduA9iChfL2B2WE8aI
+Name: encrypted-UFGrx1PRgG9Fod74upZR+kD6h0I=
+URL: encrypted-2ZHjwi73vmW33btlIuyG2T+8VKHkhWv3LTr2q0UA886Nm91htd8MU3Tz2t69McglXgdsPS9D/hilLRsjO4EwQDtxFAXEMAHeVgCpFnbewyBvpiibKLSFcNX7xJOoSzADI+HfFGDPKyOf2r9C/9A/ZeqDftQ=
+Mentor: darnir
+Project: wget
+
+Email: encrypted-MlVmH1ARzsbUAIYSkS8s0wFqtx0FjjUAe3l3rVoMZuIcapDD
+Name: encrypted-byImxGfYrqjq8DVG7moeto20UnU=
+URL: encrypted-AygwTit5W2KgN72ymAvB879eZXYopiKi266ZzEaCRRZGSwS1SeLnYMD17cTaGEvHV1l2Sbshw0YERe1f1WeGa24U+SuhvtXJ1atzstyFfEJ7Z0vDC3WzdnIcj2pPcpeKqG102WKMfL6s67Q3PVAVO+iv53A=
+Mentor: darnir
+Mentor: gscrivano
+Mentor: rockdaboot
+Project: wget
+
+Email: encrypted-ods651LYQ+5LvQHZ3TlB3+5zR8hGrb6KJMbZUc8f9o5aVlYLADpdTqO3xQBpbBru64Ho0w==
+Name: encrypted-Fg+6MPdK/3Qg3t1EnOjvKecxW5wttUPQfKiiuvB9qolQTql1
+URL: encrypted-y9Ic35JehdyQsbrL8iXgmMbdSRu1HCRjI/N3XsErfhDmUeCwfAY/g/F1Bde4PVLY3A/3gI4vCT5d/E0XmnVNDEIt2aIHDfApBtU6Mjb+JJYAmpIzZexSVnEjoUmXAO9fzVQYziWEDZk1BSC6X43kTSJJ5bc=
+Project: lilypond
+Mentor: dak
+

@@ -1,0 +1,45 @@
+From: karl@freefriends.org (Karl Berry)
+To: stenn@ntp.org, bkorb@gnu.org, nagarjun@gnowledge.org,
+    christian@grothoff.org, ndurner@googlemail.com,
+    dachaac@gmail.com, bean123ch@gmail.com, rmh@aybabtu.com,
+    skwashd@phpgroupware.org, cweiss@gmail.com,
+    daved@windclimber.id.au, micah@cowan.name
+Subject: summer of code mentoring begins
+
+Hi everyone,
+
+As Micah said, the Summer of Code proposals are finalized now, the list
+is at http://code.google.com/soc/2008/gnu/about.html, and we are the
+mentors (and backup mentors).
+
+Between now and official start of coding is a "community bonding period" --
+http://googlesummerofcode.blogspot.com/2007/04/so-what-is-this-community-bonding-all.html
+
+For us, I think this principally means two things:
+
+1) be sure the student can get and build the source code they'll be
+   working from, the documentation they'll be modifying, etc.  I know in
+   some cases the student is already very familiar with the project, but
+   in others, not.
+
+
+2) if the FSF holds the copyright on your package, and the student has
+   not already signed an assignment or disclaimer, this needs to happen
+   and now is the right time to do it.  I will attach the request form
+   for the future assignment (which is what would be best) to get the
+   process started.
+      
+   I will give the FSF copyright clerk, Jonas Jacobson <assign@gnu.org>,
+   the list of the students and mentors, so the requests won't come as a
+   surprise.
+   
+   If the FSF doesn't hold the copyright, then do whatever your standard
+   policy is.
+
+If any questions, suggestions, problems, just let me know.
+
+Thanks,
+Karl
+
+
+[ATTACHMENT /u/karl/gnu/gnuorg/Copyright/request-assign.future, application/octet-stream]

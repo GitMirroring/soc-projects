@@ -1,0 +1,284 @@
+# soc2017.rec - Database for the GNU Summer Of Code.
+#
+#
+# This file contains the list of projects/ideas and mentors that are
+# part of the GNU application for SoC 2015.
+#
+# Types of records stored in this file:
+#
+#     Project -> GNU package participating in the SOC.
+#     Mentor  -> Mentor for one or more projects.
+#     Student -> Student participating in SOC under GNU.
+#
+# For inquiries about this file please contact summer-of-code@gnu.org.
+
+%rec: Project
+%key: Name
+%mandatory: Description
+%doc: GNU package contributing ideas for the SOC 2014.
+%type: EssentialSlots,DesiredSlots int
+%summary: Name
+%type: When date
+%type: Status enum FOO BAR BAZ
+
+Name: guile
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: clisp
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: Guix
+EssentialSlots: 0
+DesiredSlots: 1
+
+Name: Ring
+EssentialSlots: 3
+DesiredSlots: 6
+
+Name: Kawa
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: Texinfo
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: Taler
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: GNUnet
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: wget
+EssentialSlots: 2
+DesiredSlots: 3
+
+Name: MediaGoblin
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: LilyPond
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: GNUstep
+EssentialSlots: 1
+DesiredSlots: 1
+
+%rec: Student
+%key: Email
+%type: Email email
+%type: Mentor rec Mentor
+%type: Project rec Project
+%confidential: Name Email URL
+
+%rec: Mentor
+%key: Name
+%mandatory: Project
+%type: Project rec Project
+%confidential: Phone AltEmail
+
+Name: Samuel Thibault
+Email: samuel.thibault@ens-lyon.org
+Phone: encrypted-ESrCgwZrdh8gISnmu1eMvZeyTD3NPzLlmfmmdcnY5767I5Oy
+Project: GNU/Hurd
+
+Name: Sam Steingold
+Email: sds@gnu.org
+Phone: encrypted-MTlqzVMEUE42kYg2fjypeppd32Lb0f/7pDF52T6mfl/iH4Fa
+Project: CLISP
+
+Name: Werner Lemberg
+Email: lemzwerg1@googlemail.com
+AltEmail: encrypted-GVY4wM6OIHBie1tndJRjDNPgwE8=
+Phone: encrypted-5ChNU637MwlkZP8bBg2D0C0y1hNLhl8l9YU/NTOgIp2nSrBE
+Project: LilyPond
+
+Name: Christian Grothoff
+Email: grothoff@gmail.com
+AltEmail: encrypted-pOs9TCMupYUOhGGguoz2EdhDTO7uhd1fEWyz4gCJx6CboVdf
+Phone: encrypted-tpx+2dB/X0P6RMz/AAA9Du19EXnFkknIHk3ogFXFNYH2VPmI
+Project: GNUnet, GNU Taler, GNU libmicrohttpd (under GNU Wget)
+
+Name: Ivan Vučica
+Email: ivan@vucica.net
+AltEmail: encrypted-oqVL6Lhd5VGdOQnYeD1ewxi4p0gmycbc6fvhfFoFyduYMfDu
+Phone: encrypted-QsUpo1AYk/5tWJnH1JzXDmibOtRLgT+oIyISNLsOzGPAIA50
+Project: GNUstep
+
+Name: Bartlomiej Polot
+Email: bart.polot@gmail.com
+Phone: encrypted-pY0hZSODpAoB+jct4bKUnBATFeCqYzyYHN3GU8myqhUWwtcF
+Project: GNUnet
+
+Name: Thomas Schwinge
+Email: thomas@schwinge.name
+AltEmail: encrypted-Ja8iGsYUDmBUYiwPHO8D/tjkYoWjgjHQrlmqxkwmrOikscgDIeD2qC8Zqfk9wj8WXny4krfuvRcK16XyZp7bip7fPxRaotIjlmJb47b0ylQWOEw6eTYfvhBRfCmzd4egieAgA/wrr9QZhUlZue0dQzZmpNzXu1Er8urWd9VD72SoFpkD
+Phone: encrypted-8mDzLyQQte+pdYAKdY+jIW+iQnYZYtHNULglYIH6RCpU0GvCgNabVTDvwSnoSrznxsn5v4OGb4sSw6vV8dxeqWLpNdE=
+Project: Hurd, GCC
+
+Name: Justus Winter
+Email: justuswinter@gmail.com
+AltEmail: encrypted-OELBh83bk8RTOfpEoIP7CQI1K1V3ODKuqrPqoVZgydzsN1VX
+Phone: encrypted-BSA2XtZBFADnPrPBG+AiFkFLa+5HcSsmow+VAi7v8xgzTAVk
+Project: Hurd
+
+Name: Mario Torre
+Email: neugens.limasoftware@gmail.com
+Phone: encrypted-xRBe2P5zSDfEl+e4o2esiyBvUQM1K3iPlbePOBYwsT7lT+qg
+Project: GNU Classpath
+
+Name: Markus Teich
+Email: schachmat@gmail.com
+AltEmail: encrypted-cWrwWX4gMm3yQJ9Pyt6JHQhHZOdSlGy6U9sMQVQIxqNkkrpH
+Phone: encrypted-EPVZ9xEGCy1yE1B28RoXx/lf5sE06ER4K8F4yuzEfipltORg
+Project: GNUnet auction
+
+Name: Urs Liska
+Email: ul@openlilylib.org
+AltEmail: encrypted-iHuwWuXR1bk8WW/TAZcCjqnXpXayj/cMuo6DoYI/+xQXkffFETeLgSJo0Zkvh9vSfN6r6X+oXNx7FtSmwdtCccgAgMgCCyinpk6eEEVOxOV2CArC
+Phone: encrypted-q+pB3CXbAtHmTf32lbziDCKdP7pGdpfwxCkjspJcf/fTAKRI
+Project: LilyPond
+
+Name: Per Bothner
+Email: per@bothner.com
+Phone: encrypted-Gs/N8bOx8cRKusFDRJ+kwtDuqULZE4ZhVSnL1ZNJxiFcq519
+Projects: kawa, texinfo
+
+Name: Jamison Hope
+Email: jrh@theptrgroup.com
+AltEmail: encrypted-6u7yMU3e09aXVjxQ9FHY9jaoWSD09OVrrbr77gcv6kHFuG7f
+Phone: encrypted-k2DV+3+Ci9vKuUcFGHW4hgEZ9mU=
+Project: Kawa
+
+Name: Jeffrey Burdges
+Email: burdges@gmail.com
+AltEmail: encrypted-tGD3HfYMGSpiKIvzPB3BEKng8boQEPX385BgZwPtu5SrQymH
+Phone: encrypted-LLvbpNnolOrzCXLWDnlZKqDtXw/JUpmz5psxzHoYsPIS91od
+Project: GNUnet, GNU Taler
+
+Name: Gavin Smith
+Email: GavinSmith0123@gmail.com
+Phone: encrypted-aCIsYHjSVtuLoP155/0uByMC7vmRakOcByFNKnGBa5EVxzr/
+Projects: Texinfo
+
+Name: Martin Schanzenbach
+Email: mschanzenbach@gmail.com
+AltEmail: encrypted-WZ8f/niNq3iUNhuItET8W/yyu+0=
+Phone: encrypted-bLAa7g3WS0wsd0p4h4kYKKAYjYlQLVjVgEkzGMW8l8PibSsm
+Project: GNUnet Web-based User Interface [1]
+
+Name: Tim Rühsen
+Email: tim.ruehsen@gmx.de
+AltEmail: encrypted-7aOapmW6uZW36A6fHJ8EAf0Uf3bLyl0dYcJecsL1LFW1g6JE
+Phone: encrypted-iN8kFC37RHy0E1TidLFYIqgFiTQNwIYwvdCt0Btfrghs19VN
+Project: Gnu Wget / Wget2
+
+Name: Ander Juaristi
+Email: a@juaristi.eus
+AltEmail: encrypted-K9fTvp0ROgymu0vD4jAG6FFiG6FBur4xfGpLSmFMeFcCUY9Q
+Phone: encrypted-KZcReZidfClvudUdi9HimMJeyD+1R3My8FFF7EWOHA6JjiDg
+Project: wget
+
+Name: Darshit Shah
+Email: darnir@gmail.com
+AltEmail: encrypted-hHO/HIfcafnKJLe9FQ9LyocNa312KhG2c5qR3DXjmAFsWJQl
+Phone: encrypted-ZsWwA2Edda7sCQGirVCr1a6seBePtS+UL+wgpOCj2Qne+DQW
+Project: GNU Wget (Multiple Projects)
+
+Name: Al Davis
+Email: ad201@freeelectron.net
+AltEmail: encrypted-rKvnXO2YMIjGkPedvKulQNhazqC2FGkJBM/4kzKwfAT3BN4N
+Phone: encrypted-4IfV3Fmb6WylW8wAlgsfWbzXo4G3Z27WFQY57P/04KG0+lUM
+Project: gnucap
+
+Name: Boris Bobrov
+Email: breton@cynicmansion.ru
+AltEmail: encrypted-KI8bRbl0YmTIm4AWnIfry/Nf2vY=
+Phone: encrypted-/sUjys0nkbLnje78cROUH+0atuWSeDJsd5sK3ExaFnvunyuV
+Project: MediaGoblin
+
+Name: Abraham Lee
+Email: abraham@musictypefoundry.com
+AltEmail: encrypted-sILE1nqW3oOAU3nVIPVlVeOVE4homM347L4KqTxvDmRptVad
+Phone: encrypted-dRL8/1c20ov4zGQlWPg1tklGSAwVKJarxJvDH1CM+7X+zZKJ
+
+Name: Jan-Peter Voigt
+Email: jp.voigt@gmx.de
+AltEmail: encrypted-qS9t2f5103zA++SyLpN8vcZPV/uDC51Gpmaz+tfLj0+8pnFw
+Phone: encrypted-CWdcd5/VksXv/5ESvtgdodOaZtfCwMa3tqKmV8cRTWYdEADJ
+
+Name: Carl Sorensen
+Email: c_sorensen@byu.edu
+AltEmail: encrypted-1TfkwjNE57ZP1iUc+42U7ZFms2D0wZPI1yv7yVWKFpb68jma
+Phone: encrypted-4TZawEEK3aZdoTfW9hJ8VM/rCyCXFiuoYsqPp9Ivh4W9SBKP
+
+Name: Matteo Ceccarello 
+Email: matteo.ceccarello@gmail.com 
+AltEmail: encrypted-NL4DCdoraT+Xe3ovU3Ni4UotKwFpMc6oZS7IFmMaFbh/8fAv
+Phone: encrypted-d1+tdpnkoqYIB+WhdQ/YNY4ZHBocM4mQZx6o1vyxO66bMX9l
+Project: Lilypond
+
+Name: Guillaume Roguez
+Email: guillaume.roguez@savoirfairelinux.com
+AltEmail: encrypted-Ky9TCCWV48YHon4YlFnmq7M0uuo=
+Phone: encrypted-Vz2lKF2VOipMts1r7vp8TK/wyPCn84bkEtXoy/W860n5fELU
+Project: ring
+
+Name: Adrien Béraud
+Email: adrien.beraud@savoirfairelinux.com
+AltEmail: encrypted-9rnpn/GNh/1K6vJsqoDPHkm7NBU=
+Phone: encrypted-ZmWI5ztAAQmZGObcV81JYQYBxhrG5DFBgzrlNmhIX/TB3O7D
+Project: ring
+
+Name: Fred Kiefer
+Email: fredkiefer@gmx.de
+Phone: encrypted-9hAF0AimRCf/uLcnxz5uyyTCW0NltXF1aXgHa9sU3LZWS64R
+Project: GNUstep
+
+Name: Christopher Allan Webber
+Email: cwebber@dustycloud.org
+Phone: encrypted-UE8OZ61a0Vub5m9cw1yu7eYKmF8=
+Project: MediaGoblin
+
+Name: Ludovic Courtès
+Email: ludo@gnu.org
+Phone: encrypted-ISkvPl0+By0aa+UB8trQjpnAW4c1Iswr54Zh2BI0QPvZBlDF
+Project: guix
+
+Name: Ricardo Wurmus
+Email: rekado@elephly.net
+Phone: encrypted-e8gCoOUQcTw0fVeowjVHo6F7HPqR/6En2TV9rumP3IHAjMF8
+Project: GNU Guix
+
+Name: Vladimir Tzankov
+Email: vtzankov@gmail.com
+Phone: encrypted-RfJZ12+txhfu3CpDUmm2LC/jnup/uMR+nIove86VUagqc6OE
+Project: clisp
+
+Name: Alexandre Lision
+Email: alexandre.lision@savoirfairelinux.com
+AltEmail: encrypted-9NedOpkRuUoW8XgIEOrq7zXbGD8=
+Phone: encrypted-NlT7etTJzHOmTeYtkJmLhx65Lnr6oNS9cB263ovm68Mi3uGc
+Project: ring
+
+Name: Stepan Salenikovich
+Email: stepan.salenikovich@savoirfairelinux.com
+AltEmail: encrypted-PxLlmLE6GwJ054282EKOwfITars=
+Phone: encrypted-op61xX8kyCh51vWmWDtOTzEE/6Zt4LhAViReOuVaRNvIh+kI
+Project: ring
+
+Name: Dorina Mosku
+Email: dorina.mosku@savoirfairelinux.com
+AltEmail: encrypted-jdhfj9qnjKCzLG4NKvKRF4fCvww=
+Phone: encrypted-l10XRQTbIbA/iNI95Y6TftVJh+diudVLU8/0s3lb8BBUIWhm
+Project: ring
+
+Name: Jeffery Shivers
+Email: shivers.space@gmail.com
+Phone: encrypted-GjMbJgBPtsNWQ1JSmDI76dqVEwFfXLrgL0Z5Bk6GQ9wlzRa1
+Project: lilypond

@@ -1,0 +1,505 @@
+# soc2014.rec - Database for the GNU Summer Of Code.
+#
+#
+# This file contains the list of projects/ideas and mentors that are
+# part of the GNU application for SoC 2014.
+#
+# Types of records stored in this file:
+#
+#     Project -> GNU package participating in the SOC.
+#     Mentor  -> Mentor for one or more projects.
+#     Student -> Student participating in SOC under GNU.
+#
+# For inquiries about this file please contact summer-of-code@gnu.org.
+
+%rec: Project
+%key: Name
+%mandatory: Description
+%doc: GNU package contributing ideas for the SOC 2014.
+%type: EssentialSlots,DesiredSlots int
+%summary: Name
+%type: When date
+%type: Status enum FOO BAR BAZ
+
+Name: recutils
+Description: 
++ GNU Recutils is a set of tools and libraries to access
++ human-editable, plain text databases called recfiles.  The data
++ is stored as a sequence of records, each record containing an
++ arbitrary number of named fields.
+Contact: bug-recutils@gnu.org
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: emacs
+Description: 
++ GNU Emacs is an extensible, customizable text editor—and more. At
++ its core is an interpreter + for Emacs Lisp, a dialect of the Lisp
++ programming language with extensions to support text + editing.
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: wget
+Description: 
++ GNU Wget is a free software package for retrieving files using HTTP,
++ HTTPS and FTP, the most widely-used Internet protocols. It is a
++ non-interactive commandline tool, so it may easily be called from
++ scripts, cron jobs, terminals without X-Windows support, etc.
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: gnunet
+Description: 
++ GNUnet is a framework for secure peer-to-peer networking that does not
++ use any centralized or otherwise trusted services. Our high-level goal
++ is to provide a strong free software foundation for a global network
++ that provides security and in particular respects privacy.
+EssentialSlots: 2
+DesiredSlots: 2
+
+Name: kawa
+Description: 
++ Kawa is a programming language for the Java platform. It is an
++ implementation of Scheme, which, is in the Lisp family of programming
++ languages. Kawa has many useful features, including convenient
++ integration with Java. It can be used as a “scripting language”, but
++ includes a compiler and all the benefits of a “real” programming
++ language, including optional static typing, so Kawa programs can be as
++ efficient as Java.
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: clisp
+Description: 
++ CLISP is a Common Lisp implementation by Bruno Haible, then of
++ Karlsruhe University, and Michael Stoll, then of Munich University,
++ both in Germany. It implements the language described in the ANSI
++ Common Lisp standard with many extensions.
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: libffcall
+Description: 
++ GNU Libffcall is a collection of four libraries which can be used to
++ build foreign function call interfaces in embedded interpreters.
+EssentialSlots: 2
+DesiredSlots: 3
+
+Name: hurd
+Description: 
++ The GNU Hurd is the GNU project's replacement for the Unix kernel. It
++ is a collection of servers that run on the Mach microkernel to
++ implement file systems, network protocols, file access control, and
++ other features that are implemented by the Unix kernel or similar
++ kernels (such as Linux).
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: gnucap
+Description: 
++ Gnucap is a modern post-spice circuit simulator with several
++ advantages over Spice derivatives.
+EssentialSlots: 2
+DesiredSlots: 3
+
+Name: libredwg
+Description: 
++ GNU LibreDWG is a free C library to handle DWG files. It aims to be a
++ free replacement for the OpenDWG libraries. DWG is the native file
++ format of AutoCAD.
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: drgeo
+Description: 
++ Dr. Geo, a libre software to design & manipulate interactive
++ geometric sketches with constraints.
+EssentialSlots: 2
+DesiredSlots: 2
+
+Name: mediagoblin
+Description: 
++ GNU Mediagoblin is a free software media publishing software that
++ everyone can use.
+EssentialSlots: 2
+DesiredSlots: 3
+
+Name: guile
+Description: 
++ Guile is the GNU Ubiquitous Intelligent Language for Extensions, the
++ official extension language for the GNU operating system.
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: bison
+Description: 
++ Bison is a general-purpose parser generator that converts an annotated
++ context-free grammar into a deterministic LR or generalized LR (GLR)
++ parser employing LALR(1) parser tables. As an experimental feature,
++ Bison can also generate IELR(1) or canonical LR(1) parser tables. Once
++ you are proficient with Bison, you can use it to develop a wide range
++ of language parsers, from those used in simple desk calculators to
++ complex programming languages.
+EssentialSlots: 1
+DesiredSlots: 1
+
+%rec: Mentor
+%key: Id
+%mandatory: Project
+%type: Project rec Project
+%confidential: Phone AltEmail
+
+Id: aleflamed
+Name: Alon Levy
+Email: alon@pobox.com
+AltEmail: encrypted-C6oArZZzEVjbhHU0TCcvWAmAujx/jsIoqppiLIrGPAPcgpfp
+Phone: encrypted-8x5k5K+y9FcPu+tR4lOR/2z+40k=
+Project: mediagoblin
+Ideas: upload progress report, multiple file upload, d&d, android app,
++ cli, citations, annotations, or anything Chris wants (suggested python 3
++ port).
+
+Id: carlos@systemhalted.org
+Name: Carlos O'Donell
+Email: carlos@redhat.com
+AltEmail: encrypted-F/Tc8KMduJip7tIcgiSDKPKVforjShPP2SfUGnyoaYfkycmT
+Phone: encrypted-IwsnIKtUqhvyebllkQltFxJ+YCsUpFBRsIuYzBjfczmZRCye
+Project: GNU (glibc)
+Ideas: https://sourceware.org/glibc/wiki/GSoC
+
+Id: ?
+Name: Joseph Myers
+Email: joseph@codesourcery.com
+AltEmail: encrypted-+GPgAuGZEDyaGxOVSklYkE3CD4w=
+Phone: encrypted-8+QcJu2CrJyJ6xEjb8OB0cTu/Fk=
+Project: GNU (glibc)
+Ideas: https://sourceware.org/glibc/wiki/GSoC
+
+Id: jasleen
+Name: Jasleen Kaur
+Email: Jasleen7956@gmail.com
+Phone: encrypted-kkj3MdWpE6X0SqVOVsNFw1mWPJ0=
+Project: drgeo
+Ideas: DXF support
+
+Id: tg
+Name: Gabor Toth
+Email: gsoc@tg.psyc.eu
+AltEmail: encrypted-0xKWDO6wi0XQ+HTjRXa/t60Z1qoFkkw8LNvyQkmwSMuhKY1p
+Phone: encrypted-X21aAFCkK9qCSyJQFSvW0POqwdf4WuSze/YFhwoluFj4wVHM
+Project: gnunet
+Ideas: Social applications
+
+Id: bartpolot
+Name: Bartlomiej Polot
+Email: bart@net.in.tum.de
+AltEmail: encrypted-uSl7dEI/3Oq00qFIasC8k3gwUhqHfuuWB08Go3ARnyP5GyHq
+Project: gnunet
+Ideas: Multicast implementation
+
+Id: gvvaughan
+Name: Gary V. Vaughan
+Email: gary@gnu.org
+AltEmail: encrypted-CSkPRixn9wRsrWo8IkpciH/6RJk2OuSMj4C8WaF8CVkOi16m
+Phone: encrypted-IUkz0O37fqWEBMBelw+mLrVjniLJzduFjjSTtDHhz4wjWG9E
+Project: zile
+Ideas: student proposal covers - unicode editing and display; BDD
++ test migration; splay-ropes text buffers; merge Zee editor fork
++ (+others submitted to GNU GSoC project ideas page)
+
+Id: rrt
+Name: Reuben Thomas
+Email: rrt@sc3d.org
+Phone: encrypted-77EJDUWzFIXHdzLGUyDikPIHL4la0QHKt/2Mzp2Hv1q4szMn
+Project: zile
+Ideas: as per Gary
+
+Id: jemarch
+Name: Jose E. Marchesi
+Email: jemarch@gnu.org
+Phone: encrypted-ArjvjdMcND7JfzFpCz1p+RAwqjh9bAI5fSlxDGXCMEIN7chO
+Project: recutils
+
+Id: bothner
+Name: Per Bothner
+Email: per@bothner.com
+Phone: encrypted-hAyI0rX3R9GrRdh8Sn0YfOlTNx/6AXa1W0PCEKS5K8EBEs84
+Project: kawa
+Ideas: any
+
+Id: chturne
+Name: Charles Turner
+Email: chturne@gmail.com
+Phone: encrypted-/Xdgx7Bdxr7rJGVgxH7ZmHCLXAXwzMakuqDQ3iqX/0B0o1cv
+Project: kawa
+Ideas: 
++ - REPL console and other REPL improvement,
++ - Common Lisp support
++ - Output formatting and pretty printing
+
+Id: jrh
+Name: Jamison Hope
+Email: jrh@theptrgroup.com
+AltEmail: encrypted-CW271bFP5z3ys+vnkfNIG9su9TXrGqB8Gusdo2827ntEkxCq
+Phone: encrypted-2g9lHmOjHkwossW4X5P1n4A3mAfXKUaseuM0B6YVGroKNaQS
+Project: kawa
+Ideas: 
++ Any, but my top choices would be
++ 
++ - R6RS and R7RS libraries and syntax
++ - Common Lisp support
++ - Quaternions
+
+Id: sergiodj
+Name: Sergio Durigan Junior
+Email: sergiodj@sergiodj.net
+Phone: encrypted-L7Nap0ZRiksdwh8CzvA51U/WcTvwELG/73UuUaFvG2Ng7dIO
+Project: gdb
+Ideas: 
++ - Console interface to GDB by MI protocol
++ - ARI revamp
+
+#Id: jave
+#Name: Joakim Verona
+#Email: joakim@verona.se
+#Phone: encrypted-trBPdcWGXR8Y+wVlppI5XvRHCmY=
+#Project: emacs
+#Ideas: The xwidget project.
+
+Id: khalas
+Name: Avneet Kaur
+Email: kauravneet958@gmail.com
+AltEmail: encrypted-CsdqipkuHUFMpQHjF6F3pT79+MaQo/lWEaKxTJ7enPI5J6FW
+Phone: encrypted-u1Z37Bx7hU8ObAavzAhO+gNx6jWVgae/FmwMrMo/r0AkWFDL
+Project: libffcall
+Ideas: 
++ - Avcall and Callback Cleanup
++ - Platform Independent and Technical Documentation
+
+Id: tschwinge
+Name: Thomas Schwinge
+Email: tschwinge@gnu.org
+AltEmail: encrypted-7lUlD7Y5/6bEWLL5i/YkHlBgmxb6hmMcJzJNddSfkQB4dtSh
+AltEmail: encrypted-+u24GKI4sCYQywtWpfOUBGVj2PtmWVLDjCv6EKAkoaX34WTK
+Phone: encrypted-ElMgBNtW7yquthEOScKAItAzw/lcCEMRt0vRoI8IGdvjV0dR
+Project: hurd
+
+Id: darshit_shah
+Name: Darshit Shah
+Email: f2010269@hyderabad.bits-pilani.ac.in
+AltEmail: encrypted-rm9d9u4AtWCF0b71IvfiqIsIp012T3E+0g6dJqDlHBjopvls
+Phone: encrypted-BW/Ud+00yhjdpJ2qTPfrpZR6OsAZ63ecexfprW5sl5IeX7M9
+Project: wget
+Ideas: Python3 based FTP Test Server
+
+Id: fhgpqf8h
+Name: Al Davis
+Email: ad201@freeelectron.net
+AltEmail: encrypted-wYaubhm87q7uK6agYhtAZbGDvedpZl5NWPD764OFZ0fF8DpeCO4MPLwnO9S81+hkOgOByw==
+Phone: encrypted-AEDXU/dFVCyZAKsv1vk5Rxzo6jTDIYet2RVckB7yuwM7GZ5m
+Project: gnucap
+Ideas: gnucap
+
+Id: pitanga
+Name: Rodrigo Rodrigues da Silva
+Email: pitanga@members.fsf.org
+AltEmail: encrypted-gIircV199VR238jREbkJa4zQ5ew3EkS8scIEdSIm7TF3Khbg
+Phone: encrypted-jdw2lIne3CFb7naEPeXUsqq2R8Pftt21Owad+Or5uNLc0maL
+Project: libredwg
+Ideas: python bindings
+
+Id: akim
+Name: Akim Demaille
+Email: akim@lrde.epita.fr
+AltEmail: encrypted-lBYdNygXhrGygp3tWK4B4eFhFVUzvtLmE9FJ1Cr3HsU+KwyO
+Phone: encrypted-ZpkDzA7JgqNruPe8j1sybetHy6D4oV2LZVnHR92UHWN+A7sj
+Project: bison
+Ideas: GLR parsers in C++
+
+Id: wingo
+Name: Andy Wingo
+Email: wingo@pobox.com
+Phone: encrypted-18MYlXLR/n20n/1cWcLDTOA5yGmMjdv6HtESP8X8v+hVCeji
+Project: guile
+Ideas: guile
+
+Id: jave
+Name: Joakim Verona
+Email: joakim@verona.se
+Phone: encrypted-vW/sBe3a2fjnLXbjkaWD5VGggEo=
+Project: emacs
+Ideas: xwidget
+
+Id: daimrod
+Name: Grégoire Jadi
+Email: daimrod@gmail.com
+AltEmail: encrypted-Lw05+PIIcQLNtFZ/fyD7pZXPBL6C032rzdk2Y+1e0M7FyJgB
+Phone: encrypted-H6pTpLtPRtA4Sf3oPb2wHmf9xkKh06JA6CQ6mS6VAIxw2m1a
+Project: emacs
+Ideas: Emacs XWidget
+
+Id: cwebber
+Name: Christopher Webber
+Email: cwebber@dustycloud.org
+AltEmail: encrypted-03mTieipw23F9VNsMuhdaOPqBaioNtQPG9wbe8OzUG19c7pl
+Phone: encrypted-og+nC1wEFuQ1c9DYZPVj1c/Vm7s=
+Project: mediagoblin
+Ideas: MediaGoblin
+
+Id: hsrai
+Name: Hardeep Singh Rai
+Email: dotorgdotcom@gmail.com
+AltEmail: encrypted-SxcOfSG1GYnkvMzA95MvHa7F/agXx5beHReu0fFJP0H8pfON
+Phone: encrypted-79o+vZalEGOG7bOkydlK3cXXLl70gP8r/PS74VZktHvOMR1p
+Project: libredwg
+Project: drgeo
+Idea: To enhance support to more version of format, developing test suit.
+
+Id: sds
+Name: Sam Steingold
+Email: sds@gnu.org
+AltEmail: encrypted-xM+49T/qahnI+RN6Vf9tUcEL8KgLgldw4xH94Q+kXfo/Iekq
+Phone: encrypted-L8uSXonTLlDh7JC/x0SNO1ZM37UPlptwD1VpyukaDV6x3aYW
+Project: clisp
+
+Id: : sthibaul
+Name: Samuel Thibault
+Email: samuel.thibault@gnu.org
+Phone: encrypted-hcWU/NYP3s6mwdFsAQPF6LT0V8LjiQAWPeATnUHLBbg4TMIIErNNqz+zQE3umhoDCajHFzVOjF/9jzu66o9D3YvbWNBwZ/iXeWddwlQOYclhokkg
+Project: hurd
+
+Id: slomo
+Name: Sebastian Dröge
+Email: slomosnail@gmail.com
+AltEmail: encrypted-5WnXHQ/V6YHKxFl2vaKYAtM4oUAynsbW+AOdc7IS6EHvkCGa
+Phone: encrypted-4+MFCDiwKtjp2FjBUE7wX5nFsc1RuFYhWkSPPHoZWK21zVsP
+Project: mediagoblin
+
+Id: vtz
+Name: Vladimir Tzankov
+Email: vtzankov@gmail.com
+Phone: encrypted-Nfw/xphPZS0hj9Iacup1BPJHRK/YpRQjrPJH2bSWPn1YrpPl
+Project: clisp
+Ideas: clisp
+
+%rec: Student
+%key: Email
+%mandatory: Work
+%type: Email email
+%type: Mentor rec Mentor
+%type: Project rec Project
+%confidential: Name Email Work
+
+Name: encrypted-BaF231lkikqZFicAhdiMbBpzaPQcw2c7Y79B/fBpn8hWnhQ1
+Email: encrypted-o/jCx5Nk0MOhQbxKyNwrA/Q8dhg/zUiIVG2GDdHpzMhEZUL4
+Work: encrypted-OsAYXBsURDUZ57EbziHqqvFShTnE/MNEAmVUeyNnk76gMDk/O5xfHJ/4eChmce1VX15wMQ==
+Project: libredwg
+Mentor: hsrai
+
+Name: encrypted-4pGkd8Ra4688AV+5LLzZxdaploapykgPIQnaOgBG7RRNiorM
+Email: encrypted-uv6eIG0srFcExhs7TAGZmPbPQ8IVZ6pOiRREfzyAyAg1YfyGSkrXKhaxyvHQFWCpx8Xndg==
+Work: encrypted-2b74ibvXL54y7lWu3fArzTIfnJmayOGiJ+JlXlVVmVF+grcho+TlRtSqYj/F4ENUFpTenLBMvTZe+dkL11Azo2KRros=
+Project: gnucap
+Mentor: fhgpqf8h
+
+Name: encrypted-0oQ0VgaGl4QF32k42JAgDwvrtaNLsrGrY7xXwqQoiasa9LQd
+Email: encrypted-0RWLh38H1DOAVLjsoI0SKNgHCXSDdZY/fM97XVWsSwZ93zEe
+Work: encrypted-qARn+2FOG80LTcRgHQTOIDsU/xH3LGevtFMtX0xRMhVJibU5EdWcaS9aFMFg4fc6TXKhRA==
+Project: gnucap
+Mentor: fhgpqf8h
+
+Name: encrypted-+r/K2W7csSTX1dFoz5kcmZ5mRyXgYTIF6jErOzJ/s+m3nfxl
+Email: encrypted-25pt7cgshHmKBtu7348toEvu7WfKxUCXXAPb0BII52Z+2AMu
+Project: guile
+Work: encrypted-iyktUDTfnykml3Uor5OtL5brz3s=
+Mentor: wingo
+
+Name: encrypted-5WiJ1/cWMiZ4+nGXWD1VKs78h18=
+Email: encrypted-vI+tmpqOjAZRWGkWM5Eqj2PFhQG5W+f+9/t5ZKIPcwBiHmHp
+Project: gnunet
+Work: encrypted-0Y4eueJm/NiGWWLTlSIvRvNBh0nQ9x8jRmWoO0+pbME2cvsO8AnVALvVl6RGPI1x9dQvyA==
+Mentor: tg
+
+Name: encrypted-grHF7DZW1/9+MpjLA15FXFludy/WKHF655B2twfEhumneLS1
+Email: encrypted-t1EAWWsy+uW+PFg9hsax0BQ1T6e3WvrIP7SQaJWbiZNYRvOD
+Project: gnunet
+Work: encrypted-HGY6h64uODtPoFSUSZ4uXKFE2BsM5I6YEt/6A1hIoFmfI3QV
+Mentor: bartpolot
+
+Name: encrypted-2rdR86auG//iv5qwRvkCEgOe+pBReaCvpP5f/us+1eN9f5TN
+Email: encrypted-DU1fiH2YMDALjyVxK9jnLvZ+6YNjG2eUGHWj1FS/dcH92Z9t
+Projec: hurd
+Work: encrypted-Kbv+602nhll1vn5BZccwsBcTBEMCtAJczQ7/xXVR4ohuxq84
+Mentor: sthibaul
+
+Name: encrypted-gzpBpob/xvLJu6dVu/MdLr0exvMYV1itGmEda+k1wykw+Ckv
+Email: encrypted-ZYrMRbYU1GxzL8GryqgtHjry/1vCG3H8FeFKvH+flFaethx5
+Project: kawa
+Work: encrypted-PwgqG2g3sM0kQQiTAq3luMU4XSVdIAfit9uEYn9D8XEZpxoZjyHRaKlKceJ61jZ6+I7nQw==
+Mentor: bothner
+
+Name: encrypted-CJQKEBuAz8YRHVRKMHAkhuGywgr+80OzcrawmFz5BW4Io4NM
+Email: encrypted-JEfzpLQyzveSSnvQPi9I1NRjBpyfcMx1oDXq+zp6iM7KtMUP
+Project: libffcall
+Work: encrypted-0NCG/Wwz2GlqVYFIAGWXQxFypO/Zym+KHb6/ZVeEXjLjDKEeOpYWi0ddGRAn7IJPsF3uNA==
+Mentor: khalas
+
+Name: encrypted-dXQP58fwVDM0rgyFWKacebEprNA=
+Email: encrypted-PreeRiJKlHvaFsHrdX4YFlO1f17BpmwkWciNlMNYaTQR9xDJ
+Project: libffcall
+Work: encrypted-vqDfBaUnAEtQrscXBQlNXuCp5rvjZl6haiHvkcUPLrKn1+amrIxLL11trHOk7Duok95bg/UBclmF2ISfYSlUumxCmQE=
+Mentor: khalas
+
+Name: encrypted-C7EgcW/5pHKHX9jWnpN6ATpppXA=
+Email: encrypted-YplcOZycuqyWyKBUCmn4uQDMgrqqUN2smGAspd5GmxRr1TKH
+Project: drgeo
+Work: encrypted-LcxDIP09VyHv3++DyR5+HSuUIxBQoXst724uyLOKcJLxwYNX
+Mentor: hsrai
+
+Name: encrypted-aztDwZvwhyZK7kHK1y6ArZ2YLmlFCz+i+Ei5Hwog+WLUss21
+Email: encrypted-qyc/ZcjMtUrrsz479qsUHCGnziybC8yfqdtYzsQilpiKif7a
+Project: drgeo
+Work: encrypted-zg6fxNA+ECNfeuD/od7Zy3GGGslyZnaL1GmPHDpPEJW7vOqY
+Mentor: jasleen
+
+Name: encrypted-7Ew3m5Mi+hRXR9vtssiRmzQE7WzZ/lV81e5h+yoJDIE32jB8
+Email: encrypted-N+GvqAgsyCjg9nT13iVzlEl/luXu5y31hDKnXkEdMgSFIDt8
+Project: mediagoblin
+Work: encrypted-ZElu5GJADPd1kVLWmH448UJs857HFmow6LW8zEwJ5hPosyey+fCMPybMxTypDrU4Dn+r3A==
+Mentor: cwebber
+
+Name: encrypted-fY9J1qe+v6P3yZzUC7wZkAkzd44=
+Email: encrypted-q1+1PfbJSbsdp93x503iK+T+AVRkYdZksf2LmBnhe95YFPQx
+Project: mediagoblin
+Work: encrypted-izv+AMJfs6c5i5QvhNrTP0sTIAgWPegJfCI8xhrYuSNBPLkueB1U2eWIcqsMv21MGUuXlmpv9tpxzZhV4t3jVqdd0hs=
+Mentor: slomo
+
+Name: encrypted-XQgbguhjkn64wG/g8uH1j9xLzMrBFf/iTiyoptwsOzeMPxLp
+Email: encrypted-EJJ271cV+YxuTOsDEgxpZVsZRjMbTHLv84OzRYd7DetG3UHq
+Project: recutils
+Work: encrypted-1+XnjX/cQSYcG2HdwwPsneGbtsKEAph5zTqUoLOrA3R2AGddLEXK9haHYdc28p6gAsX5yOWUtgXZOqV5r2l8vzCueMk=
+Mentor: jemarch
+
+Name: encrypted-A0sqwPfWmuvPmW4CPiVVyl8rk5U=
+Email: encrypted-HY7p64NIjjrvyzPDtMqFtIs/vAipc2WpH+CVO/dT0vyfI+dC
+Project: wget
+Work: encrypted-MmDNkH/9T5X00CeElkR24SGsJiananqNuFtPm9UMIcY8jdVPqnyhTyGATzbDTjyv4FeG2g==
+Mentor: darshit_shah
+
+Name: encrypted-WA0jMAAIYPAVHN+2wwcQOFYqwL0=
+Email: encrypted-tcovWfpygGjHAfo7YdUo8ZDznnouPFC9j9Zr6xXsZKjM/tOh
+Project: emacs
+Work: encrypted-D14T9i14KgejUlSczW4zET9rANP3GMPu47LqSMap2wmonsrg
+Mentor: jave
+
+Name: encrypted-5V9e8zH1fxDEEvNwszdU3CFD6I/hkPfg11xpqwF2LjFG1cDP
+Email: encrypted-VsZkgroBVMSb+0j3yeeNAbKWs4jZZ4nC1ubTRFx6sfzu2kXuh5QkvROHEqBhqWGa+vT9Ug==
+Project: bison
+Work: encrypted-eL21V369MBKd2tzKzNdKXS2ipy4RJHrsL8VU30LLD5e1tC6FWhbnmOREpNkV8O191fXHZw==
+Mentor: akim
+
+Name: encrypted-L8CDsUKbbWjXlMx+FrRLDXjj6r8vmYl+dUJQzAyDX5/TO9M6
+Email: encrypted-nijBIwMgNrmpxJZHQQoiogsbwL/mivRzfkUfC0s/JQP39e+9
+Project: clisp
+Work: encrypted-TssLnDq62m2xGxaqhVTCCLVKCKI=
+Mentor: vtz

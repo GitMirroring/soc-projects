@@ -1,0 +1,220 @@
+# soc2018.rec - Database for the GNU Summer Of Code.
+#
+#
+# This file contains the list of projects/ideas and mentors that are
+# part of the GNU application for SoC 2018.
+#
+# Types of records stored in this file:
+#
+#     Project -> GNU package participating in the SOC.
+#     Mentor  -> Mentor for one or more projects.
+#     Student -> Student participating in SOC under GNU.
+#
+# For inquiries about this file please contact summer-of-code@gnu.org.
+
+%rec: Project
+%key: Name
+%mandatory: Description
+%doc: GNU package contributing ideas for the SOC 2014.
+%type: EssentialSlots,DesiredSlots int
+%summary: Name
+%type: When date
+%type: Status enum FOO BAR BAZ
+
+%rec: Mentor
+%key: Name
+%mandatory: Project
+%type: Project rec Project
+%confidential: Phone AltEmail
+
+Name: Urs Liska
+Email: ul@openlilylib.org
+AltEmail: encrypted-O4QHEYIigUQuMCpzwkidZo96FNLFT79dkdAOpH9LsD70u3Ab
+Phone: encrypted-SQc536OmXTOg2di6mCdKUt2GVIKDpf8uNzpeUmX3kXTVM3st
+Project: LilyPond
+
+Name: Carl Sorensen
+Email: carl.d.sorensen@gmail.com
+AltEmail: encrypted-afNv1JLYCN/YV6SKMx4i/T4fMhi7EIZkganTGg1dl7roO6jl
+Phone: encrypted-UlklWsS5yo+Geg9tRjxVR5nkn0/vtx2PfDIKaC9NuZWHKEVN
+Project: LilyPond
+
+Name: Mathieu Lirzin
+Email: mthl@gnu.org
+AltEmail: encrypted-BMV5WqYo8NWDgy8VMfBbSIQX9dWaCJuRywKl3vKyOibVNOhN
+Phone: encrypted-M8VvtOr0t7MhULTnRdT7QYp9WYXZlQ9U5ICrcluT8JSZlDCV
+Project: Automake
+
+Name: Martin Schanzenbach
+Email: mschanzenbach@gmail.com
+AltEmail: encrypted-4RmfPL+NsjnSKe/HjzlTu5ke+FY=
+Phone: encrypted-RTzKx/66VmzPDUQEwlBaXohETcinkdJ3eiHLMziNZ2PJF9HL
+Project: GNUnet
+
+Name: Ludovic Courtès
+Email: ludo@gnu.org
+AltEmail: encrypted-okgQagyhIexL28W8hJ/ChxyGAzFy/Lg3RBhzHc3OJwXfcsHw
+Phone: encrypted-B2AEzHprXhcs8OFjNw6jmGehosiOTHt8rcBb04opF95dsXG3
+Project: guix
+
+Name: Danny Milosavljevic
+Email: dannym@scratchpost.org
+AltEmail: encrypted-xx7QmudrW+xFsdNOSXYufnxhJ3ZDYxzwIVTk0e4g1SsY2Pbf
+Phone: encrypted-cTZIUfcIDTOBgA0RUK7Y0tIQTsGhiCHlsJkTrVtjaZvSHmzg
+Project: GNU Guix
+
+Name: Nils Durner
+Email: ndurner@googlemail.com
+AltEmail: encrypted-/shPBk9kcg9jPbqIIJ4HgeZPD8o=
+Phone: encrypted-xiSc6G1xXxqz+ouS5okLjhw++3EBd0JBG6aL045EqFp2OEPe
+Project: GNUnet, libextractor, libmicrohttpd
+
+Name: Markus Teich
+Email: schachmat@gmail.com
+AltEmail: encrypted-CSYcCqwsREFHkmHt3eGl0L7I68QZzdg3UPag4DQqhs/QUFTm
+Phone: encrypted-ZoOfaRQW0hWyBB3M/fpR+nt6FRF7+aNEBq2+HO9jm6ILsMeB
+Project: GNUnet auction
+
+Name: Christian Grothoff
+Email: grothoff@gnu.org
+Phone: encrypted-VuMkyGeKKm3TiZgm7Ps7Y9evR3FO7eBzi9bY9QOz6zxl+L0w
+Project: GNUnet, GNU Taler, GNU libmicrohttpd, GNU libextractor
+
+Name: carlo von lynX
+Email: lynX@gnu.is.psyced.org
+AltEmail: encrypted-eshP7ul0n3e79kP3qpvVTYS4N5dR2/65QfvfudxmxSBoaf1hFOFZkC62hnOAPaDEM64xNA==
+Phone: encrypted-2UJp53swHxiR+lVDt6dCb1IIVC9ptkcDql0zT5fGM+8ewztx
+Project: secushare.cheettyiapsyciew.onion
+
+Name: Per Bothner
+Email: per@bothner.com
+AltEmail: encrypted-rxtUwnXuu62EUNp8uZt87mnzry4=
+Phone: encrypted-jFeStPdF3Z/hPdMpzFP2q1nVSms4tqSQoW04GvrSUQqNqday
+Project: Kawa
+
+Name: Jamison Hope
+Email: jrh@theptrgroup.com
+AltEmail: encrypted-QISthhPq4sl7Hiv0Pncd0h0tkXA=
+Phone: encrypted-b43gBiGqh3n8+HU/7HrRQE4gOAVZs6sMWpDabSnhORjDEa7R
+Project: Kawa
+
+Name: Ivan Vučica
+Email: ivan@vucica.net
+AltEmail: encrypted-1HlgXhKzqApqxaC403gR9TH34La2JNTqAH2D/xIGZK9bAZaw
+Phone: encrypted-QxishiaTyk2A4GfGhRdDvNywa2BUWpIp7ymqq5OIdXKZDn7C
+Project: GNUstep
+
+Name: Florian Dold
+Email: flo@dold.me
+AltEmail: encrypted-AaLuTQPUHc4NO5C9SgKyw4nYIydY5N3EjepPxKBvQTks1h51
+Phone: encrypted-o+Isds0b2Ucv6i26pb8WN/01oJ+Q1XtsvzO3wcSv+QKHKho/
+Project: GNU Taler
+
+Name: Thomas Schwinge
+Email: thomas@schwinge.name
+AltEmail: encrypted-SxhG2v8B1QwZ3N0NbhPuXvPAZeelSCZKcCpffkrvl1AfPisXrmdXr3aGb+b+zCBi4eOkN1srW8V6pWSrHxPGF+VnLMzamYnXQvu3ELfn1KO5EgE0v6trDjT5sioKYVLkNbAenRmxbm7cAOJCNGMpcsCuVCXl7VlEal9MvQox6BREod96qBCyg4hdPmBDlmBhoO8Tqte/++XmiNyTKSztYHUFuGM=
+Phone: encrypted-hx1i3OZQ6VPqqnwvBp+v46s+GhTJxQKnts1wtWVA6eSXKnx80gJ29NwN3jagx/wOFXNNoBQdLRm3xQh5iKEHrdHAtfU=
+Project: Hurd, glibc, GCC, binutils, GDB
+
+Name:     Ander Juaristi Alamos
+Email:    a@juaristi.eus
+AltEmail: encrypted-sUjQIVkm/ves83co7OBOtP6wPsY1wSmTDgNnUPvIEUCk2gM/
+Phone: encrypted-kOccsc0L6gE/LElokpDfdvd8EL01Xo1vLt4eGJHq++F1bWrJ
+Project:  GNU wget
+
+Name: Jehan Pagès
+Email: jehan@gimp.org
+AltEmail: encrypted-tmBUpaj/XOBuzNrJxq7TWTXQRwm8JNrd+FwR1cOb6a6xC+wJ
+Phone: encrypted-xcAnE9sqoSiLnWKZnk4Hsyr3f1IbfLKo4fPbSgCdlyPbozWj
+Project: GIMP
+
+Name: Fred Kiefer
+Email: fredkiefer@gmx.de
+AltEmail: encrypted-NuTCMB1BcCLtYR3aj93K7b7dVZQ=
+Phone: encrypted-BDKqarYWuWNILraYqkj6sQwq+QFK64nFYa+nvqJObxij2yP9
+Project: GNUstep
+
+Name:     Bruno Haible
+Email:    bruno@clisp.org
+Phone: encrypted-Ub1X0AAuEptjC0mLF/IWIBO8II/TaGrruQSAjsItOvAR2RWS
+Project:  GNU clisp
+
+Name:     Sam Steingold
+Email:    sds@gnu.org
+Phone: encrypted-d9dvwRe/12FOVzRawwpBUcAy87MFJNb4bwlU/+3MVinaEu7K
+Project:  GNU CLISP
+
+Name: Tim Rühsen
+Email: rockdaboot@gmail.com
+AltEmail: encrypted-ExYDfqz0QL88ZHBLAjTUhhEknpVCKv7kM5GZBlY4UvlFgf7o
+Phone: encrypted-NFlUSDXVMDVlWVKv9Gj0nAiMqXfhTwDkJpCrbGu072xSgUUo
+Project: GNU Wget2
+
+Name: Aleksey Demakov
+Email: ademakov@gmail.com
+AltEmail: encrypted-9uRo3sGSEMzWMrP/kJfG0AwleIdkk+BIc3qX4sdJ3oCBKWR2
+Phone: encrypted-T2kMPmWT8NCBNmPUknMhEMPgapE8b2gbwNV6I0RbYljGwpay
+Project: Libjit
+
+Name:  Ricardo Wurmus
+Email:    rekado@elephly.net
+AltEmail: encrypted-73olI8nEJLRgraBWfvrYV5TkvVCxsI1g1L4wa9PExKyGm1NU
+Phone: encrypted-CAO/Ol9/n62QHj2nyfQTohFxLHOOXN+ctwfz+p1AbmYzhq5g
+
+Name: Gábor Boskovits
+Email: boskovits@gmail.com
+AltEmail: encrypted-JGhjdyhNpRKK/lv4eKr+PkOUtifjlVkGMWjIKYCxrADG9WgK
+Phone: encrypted-fu3SH8bsyhnPkWOJQFb1mhuEQyqDBrtb/a2BYYYH4KL23Y/N
+
+Name: Daniel Supernault
+Email: danielsupernault@gmail.com
+AltEmail: encrypted-9gAJ+VyThHQQ5oP3tXNGPQu7gKWkAEu+vjQLMYZjZERUWHxk
+Phone: encrypted-LkwcYSrvgwD8wImJUsRXgM9yAocfnGWgsYiJxCVybPLCr/Vm
+Project: GNU Social ActivityPub Plugin
+
+Name: Mikael Nordfeldth
+Email: mmn@hethane.se
+AltEmail: encrypted-rS+VzwC+H194ppwGE+2bb33W+h4=
+Phone: encrypted-hN6gNKlaa31vkQ4UaG+z5w/KrfA=
+Project: GNU social
+
+Name: automake
+EssentialSlots: 2
+DesiredSlots: 2
+
+Name: Libjit
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: GUIX
+EssentialSlots: 1
+DesiredSlots: 3
+
+Name: Taler
+EssentialSlots: 2
+DesiredSlots: 2
+
+Name: GNUnet
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: GNU Social
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: wget
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: GNUstep
+EssentialSlots: 1
+DesiredSlots: 1
+
+Name: GNU Lilypond
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: CLISP
+EssentialSlots: 1
+DesiredSlots: 2
+

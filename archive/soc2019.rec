@@ -1,0 +1,123 @@
+# soc2018.rec - Database for the GNU Summer Of Code.
+#
+#
+# This file contains the list of projects/ideas and mentors that are
+# part of the GNU application for SoC 2018.
+#
+# Types of records stored in this file:
+#
+#     Project -> GNU package participating in the SOC.
+#     Mentor  -> Mentor for one or more projects.
+#     Student -> Student participating in SOC under GNU.
+#
+# For inquiries about this file please contact summer-of-code@gnu.org.
+
+%rec: Project
+%key: Name
+%mandatory: Description
+%doc: GNU package contributing ideas for the SOC 2014.
+%type: EssentialSlots,DesiredSlots int
+%summary: Name
+%type: When date
+%type: Status enum FOO BAR BAZ
+
+%rec: Mentor
+%key: Name
+%mandatory: Project
+%type: Project rec Project
+%confidential: Phone AltEmail
+
+Name: Martin Schanzenbach
+Email: mschanzenbach@gmail.com
+AltEmail: encrypted-pIqj8Jx79Ct27g57tOlAMopP8Em3SLdVAoZjurr3fCCCR3VP
+Phone: encrypted-ed7p7pgA39MiDdjJUoRGWcXvEdUxedXT9H0US9+ud0kTe3Cn
+Project: GNUnet
+
+Name: Diogo Peralta Cordeiro
+Email: up201705417@gmail.com
+AltEmail: encrypted-NrbRNGd4m64jLDCxU86rhBqbzgOexlXDN7EqYCau1FohEnzA
+Phone: encrypted-vhZ5Z1l26h3vyI7h2ylebgxYA5mOFacaIMAlJRnyEymekFeY
+Project: GNU social
+
+Name: Christian Grothoff
+Email: grothoff@gmail.com
+AltEmail: encrypted-wRIwDl2TZwxQYmQ/18k5SqH9dEB0VDJ91nX8fcF3IPOc5FNGDgBEFIWDXSKtg3u528RHEQ==
+Phone: encrypted-fmr9j/1pHGIRP4K2VR7ACQGmasw=
+
+Name: Christopher Lemmer Webber
+Email: cwebber@dustycloud.org
+AltEmail: encrypted-mqR0vAfJm9T3/RXuqRrogsBPTFKOMI7shJU1jvQghAAPnkqe
+Phone: encrypted-GYBfytBf1oL5lujrQD7HBxURIsQ=
+Project: Guix
+
+Name: Danny Milosavljevic
+Email: dannym@scratchpost.org
+AltEmail: encrypted-fxs7nUWyMloO0zijqRHAz6hEULc7JSdv+ItpJXQi5hBMnB2m
+Phone: encrypted-z9sXDlZRvJmgA8OYhVjMaco5yJHs/XuxFUOAGIfs247agoL/
+Project: guix
+
+Name: Ludovic Courtès
+Email: ludo@gnu.org
+AltEmail: encrypted-qusaHoMG3Go7QeH9hErMdRPcg7lC4uasW189dYlHO35pv3Qf
+Phone: encrypted-xzDjpN4Hwxa3+zqhN8/K/mHRKh1QM5USlRrkcLPGIoRkokIJ
+Project: guix
+Project: shepherd
+
+Name: Thomas Schwinge
+Email: thomas@schwinge.name
+AltEmail: encrypted-McD3yeiNZcC8wbWPrAwZMuUM+gA21BIfSa3azOPS3O/OBq1M4E3EJqnbdBbxtBEiwZPocntELB3fXlDydgiAKhjMey/pLaf9y/yKezvuV0orKvr1oCEHRFTAzozoR9O8WtTzVcC5MoCmI/p/4mZcUQqcoprBn0layVyy1ZLaEIClkU5cK7NMk6SxOAFHF8GJT51Th90MZdU+yAcQJTkPnuenNpo=
+Phone: encrypted-bQzqsUM3NhS55w8spS+cOaOp8nsojkGTFFz4Zo/s/yNQ+8Igq28VNmeqWxEbGcHxEHWhcIMgqQKNwy/l7YuzqswB5Ow=
+Project: Hurd, glibc, GCC, binutils, GDB
+
+Name: Joan Lledó
+Email: jlledom@member.fsf.org
+AltEmail: encrypted-Lb3UJODQJu2A/PbQ/fsrTxhtdUuUFQdgVzE64k45P9Db4zID
+Phone: encrypted-ID0hlcOUs8e2eGFI321CnOY+01nuzhYmP5PSNN6lTzEx7Uab
+Project: GNU Hurd
+
+Name: Pjotr Prins
+Email: pjotr.public12@thebird.nl
+AltEmail: encrypted-aU0079mY/BwkgsLtMyoJmiCnp+Gu5gzAfss2IOdZ6XgPdhpt
+Phone: encrypted-bl38uoKzaBKSvroM0YloA6JuUMnGabRU+cPiTiO7JvcE5i5P
+Project: Build/autotools/make replacement system with GNU Guile
+
+Name: Mikael Nordfeldth
+Email: mmn@hethane.se
+AltEmail: encrypted-UQRYjnpEgIQc6ml4wQ0ypq8tFknSJYSDxOygmFomlJbpsJi0
+Phone: encrypted-TmwVj/cwN4rtlKLw7wRvfAyjckE=
+Project: GNU social
+
+Name: Sam Steingold
+Email: sds@gnu.org
+AltEmail: encrypted-mzRktEVcvP2SZwLP1OEadyeGmnQDh78vt68WickHG/xk6i5l
+Phone: encrypted-ZduCi/PqUmCBKPYcapnHbSn2U5q4lP6mET4Z+803MIelj4F0
+Project: CLISP
+
+Name: David Thompson
+Email: dthompson2@worcester.edu
+AltEmail: encrypted-XVOH29MFB7e6nrDNqEWeP+VLBx+J/OinJ5F39JtRpXFa+quI
+Phone: encrypted-8O3168L7LWhRR1Xw4PtdhdJkoNk=
+Project: Guix
+
+Name: Urs Liska
+Email: ul@openlilylib.org
+AltEmail: encrypted-HLpBmFEEdVklEQzdyRwxKxur6jXupMhkboIvIbn0McuxVWlC
+Phone: encrypted-aAx02kRNHUnw8Y3OdyNU51b9WTCXx7clXVjo7erBWa0r8PPT
+Project: GNU LilyPond
+
+Project: GNU libmicrohttpd
+DesiredSlots: 1
+EssentialSlots: 1
+
+Project: GNU social
+DesiredSlots: 2
+Essential Slots: 2
+
+Project: wget
+DesiredSlots: 1
+EssentialSlots: 1
+
+Project: GNU Guix
+DesiredSlots: 1
+EssentialSlots: 1
+
