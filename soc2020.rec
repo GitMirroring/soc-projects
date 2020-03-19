@@ -22,10 +22,78 @@
 %type: Status enum FOO BAR BAZ
 
 %rec: Mentor
-%key: Name
+%key: Email
 %mandatory: Project
 %type: Project rec Project
 %confidential: Phone AltEmail
+
+Name: Urs Liska
+Email: ul@openlilylib.org
+AltEmail: encrypted-LGxU/Kd1VKeLwgB7GFcVyZvUbi7tBXNklWwZ1OMaee1yEXF2
+Phone: encrypted-wv/CaeOokbgIc6df8PXRGq45BG+Gv5Cqpe2T+AdVgeQzbEWA
+Project: lilypond
+
+Name: Mohammad Akhlaghi
+Email: mohammad@akhlaghi.org
+AltEmail: encrypted-ps6vjd6OwmUi0XO4Yl4SgcyzkH5kN5fA4DKfn4sz6cKNOZ0k
+Phone: encrypted-II4rgwrk2N0l4xeubrZbJr6EQpfEHFaARU1FUVvifmsc34zM
+Project: gnuastro
+
+Name: Christian Grothoff
+Email: grothoff@gnu.org
+AltEmail: encrypted-8sXBEJjQ+FgtAe2SBbQCb5hJT8uVvLtX4eHyVuP/bOHRAUjG
+Phone: encrypted-oPLszrfwhNxTLOV8FIy+0LJB8sc=
+Project: gnunet
+Project: taler
+Project: libmicrohttpd
+Project: libextractor
+
+Name: Martin Schanzenbach
+Email: mschanzenbach@gmail.com
+AltEmail: encrypted-SMZ6CtyYRpmrDWr/IhZwvvEt1NNkis+A4xGSuGCY+ymsGnEF
+Phone: encrypted-i7IPbdlBcIMdPZlYIAgXOpoxS0JnLUaL/mrtzNil9Q/jZPTa
+Project: gnunet
+
+Name: Diogo Peralta Cordeiro
+Email: up201705417@gmail.com
+AltEmail: encrypted-eIx36A/+Koly94HCU+771weo2q48HwnPsGfdwKFyVDi/dgT8
+Phone: encrypted-zMeoz69reoJ2Y2j/zzhsdLJ+ylwcw7rNzPT87rBVlaFULKj4
+Project: social
+
+Name: Thomas Schwinge
+Email: thomas@schwinge.name
+AltEmail: encrypted-QDVnOzzhmOW4K1L0MG12O3/e/EtHgGJLifycFm1+lZNMPLFR
+AltEmail: encrypted-femaWrE5cRvGq60EnMbIaSAeFqGMLx1fS7SYEtQJ3eQKrNvX
+Phone: encrypted-FwA4uzLiJFCp8es0VLbZXMfoTi+rUPoe/EO4YWOrXe3md28v
+Phone: encrypted-vbG+UrwcHZFPAJoXO2KPRxFj1w5HXQzZPjX84WkFbkfFm4Wq
+Project: hurd
+Project: glibc
+Project: binutils
+Project: gdb
+
+Name: Jose E. Marchesi
+Email: jemarch@gnu.org
+Project: poke
+
+Name: Rocky Bernstein
+Email: rocky@gnu.org
+AltEmail: encrypted-lGSoMSMRlKoecnoaOPLwIZEPSO1aMEidSBIEQ/jkTaoN1zX/
+Phone: encrypted-RmV04kDmlV+977W6h7iiOvU+uIILVfghonpUk3m6+IHYnc1cedeg/5WWpc/20JQXq2EcAg==
+Project: libcdio
+Project: vcdimager
+Project: emacs
+
+Name: Shivam Kohli
+Email: kohlishivam05@gmail.com
+AltEmail: encrypted-1eAB3Y26OecBl2yC8aGG1dLlrBRr8zYhHj2woIrEnIIlkxrQ
+Phone: encrypted-mizpBDcoNPc5G5DAW7+6Fwh6u5/N0V5VboMIhKq7Emb4DZ1y
+Project: taler
+
+Name: Florian Dold
+Email: florian@dold.me
+AltEmail: encrypted-C06DfmPuv+TXs6PMIrC0yfGSuOSCzs6KzMuigpxnO99YhhK/
+Phone: encrypted-pRfCl6US3EzrxofSme3zvQaBJwSqQjQhp0wqWncT3v3Zzsrh
+Project: taler
 
 %rec: Student
 %key: Email
