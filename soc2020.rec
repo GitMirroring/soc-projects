@@ -95,6 +95,19 @@ AltEmail: encrypted-C06DfmPuv+TXs6PMIrC0yfGSuOSCzs6KzMuigpxnO99YhhK/
 Phone: encrypted-pRfCl6US3EzrxofSme3zvQaBJwSqQjQhp0wqWncT3v3Zzsrh
 Project: taler
 
+Name: Darcy Shen
+Email: sadhen@zoho.com.cn
+AltEmail: encrypted-SzHusRrQ0SVvFMKWrjNA9p5v08l7mJ9g1a/5vlysvsjsVy28
+Phone: encrypted-QrIj29MncIDonW8yoqktM8i2PiFwR3lLgxSuQR2iTVm/DRlT
+Project: texmacs
+
+Name: Joris van der Hoeven
+Email: vdhoeven@lix.polytechnique.fr
+AltEmail: encrypted-YX1kHVZNx/h2iOlU5H+CBdsmTsucn7Q/uu3DUXqmnd0qfHdY
+Phone: encrypted-t/rfORb2tiSuaQrRob5fZU45ijtut13CbL4OUoqNoxSm5gQQ
+Project: texmacs
+Note: Currently in Canada and soon without phone.
+
 %rec: Student
 %key: Email
 %type: Email email
