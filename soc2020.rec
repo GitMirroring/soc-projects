@@ -130,6 +130,12 @@ Email: sor.alexei@meowr.ru
 AltEmail: encrypted-Me73r99jWycds7hDtQxsBa2X3jWZvXnJM0yrLxqjhyfmUKGw
 Project: GNU social
 
+Name: Werner Lemberg
+Email: wl@gnu.org
+AltEmail: encrypted-jo202buOrrBku4abeNG/4Uw46N8/59x8UWhTOqFrMiUz0TVB
+Phone: encrypted-rE+S7NPvE9JY3coRqNJVEjMDA8GoNtL3Obxn6/+x0ti8z/BT
+Project: lilypond
+
 %rec: Student
 %key: Email
 %type: Email email
