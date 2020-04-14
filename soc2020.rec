@@ -14,12 +14,19 @@
 
 %rec: Project
 %key: Name
-%mandatory: Description
 %doc: GNU package contributing ideas for the SOC 2014.
 %type: EssentialSlots,DesiredSlots int
 %summary: Name
 %type: When date
 %type: Status enum FOO BAR BAZ
+
+Name: lilypond
+EssentialSlots: 1
+DesiredSlots: 2
+
+Name: poke
+EssentialSlots: 1
+DesiredSlots: 1
 
 %rec: Mentor
 %key: Email
