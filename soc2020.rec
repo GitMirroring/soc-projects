@@ -28,6 +28,10 @@ Name: poke
 EssentialSlots: 1
 DesiredSlots: 1
 
+Name: taler
+EssentialSlots: 2
+DesiredSlots: 2
+
 %rec: Mentor
 %key: Email
 %mandatory: Project
