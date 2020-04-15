@@ -36,6 +36,10 @@ Name: emacs
 EssentialSlots: 1
 DesiredSlots: 1
 
+Name: xaos
+EssentialSlots: 1
+DesiredSlots: 1
+
 %rec: Mentor
 %key: Email
 %mandatory: Project
