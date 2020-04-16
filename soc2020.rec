@@ -54,6 +54,12 @@ DesiredSlots: 1
 %type: Project rec Project
 %confidential: Phone AltEmail
 
+Name: Gábor Boskovits
+Email: boskovits@gmail.com
+AltEmail: encrypted-1PIEy+umHa6780/vu21XQfOit8hoYhXG36f2JL6esNSMmeocUxMOIpIIzqSuFPqIlkUHEbMZNe5sD+FE9JcxRPaZcxw=
+Phone: encrypted-GDXeEEYuZtM5m49pC/h2aUe0tPLdu+oZz+hxXJJbJpfm6kg+
+Project: Guix
+
 Name: Urs Liska
 Email: ul@openlilylib.org
 AltEmail: encrypted-LGxU/Kd1VKeLwgB7GFcVyZvUbi7tBXNklWwZ1OMaee1yEXF2
