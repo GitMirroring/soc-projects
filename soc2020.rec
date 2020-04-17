@@ -24,6 +24,10 @@ Name: lilypond
 EssentialSlots: 1
 DesiredSlots: 2
 
+Name: social
+EssentialSlots: 4
+DesiredSlots: 4
+
 Name: poke
 EssentialSlots: 1
 DesiredSlots: 1
@@ -180,12 +184,12 @@ Name: Daniel Supernault
 Email: danielsupernault@gmail.com
 AltEmail: encrypted-rFBsSTelp/+Xpc7e9uAq83v5gFBo+EHh613ONAwaPHb08tuW
 Phone: encrypted-9eIZDQahWI1k61RNbaJXmPEyALs=
-Project: GNU social
+Project: social
 
 Name: Alexei Sorokin
 Email: sor.alexei@meowr.ru
 AltEmail: encrypted-Me73r99jWycds7hDtQxsBa2X3jWZvXnJM0yrLxqjhyfmUKGw
-Project: GNU social
+Project: social
 
 Name: Werner Lemberg
 Email: wl@gnu.org
