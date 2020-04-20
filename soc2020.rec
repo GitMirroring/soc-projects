@@ -56,6 +56,10 @@ Name: guix
 EssentialSlots: 2
 DesiredSlots: 2
 
+Name: wget
+EssentialSlots: 1
+DesiredSlots: 1
+
 %rec: Mentor
 %key: Email
 %mandatory: Project
