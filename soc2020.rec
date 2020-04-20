@@ -21,7 +21,7 @@
 %type: Status enum FOO BAR BAZ
 
 Name: lilypond
-EssentialSlots: 2
+EssentialSlots: 1
 DesiredSlots: 2
 
 Name: social
