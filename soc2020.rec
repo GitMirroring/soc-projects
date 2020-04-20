@@ -25,7 +25,7 @@ EssentialSlots: 2
 DesiredSlots: 2
 
 Name: social
-EssentialSlots: 4
+EssentialSlots: 3
 DesiredSlots: 4
 
 Name: poke
@@ -70,7 +70,7 @@ Name: Gábor Boskovits
 Email: boskovits@gmail.com
 AltEmail: encrypted-1PIEy+umHa6780/vu21XQfOit8hoYhXG36f2JL6esNSMmeocUxMOIpIIzqSuFPqIlkUHEbMZNe5sD+FE9JcxRPaZcxw=
 Phone: encrypted-GDXeEEYuZtM5m49pC/h2aUe0tPLdu+oZz+hxXJJbJpfm6kg+
-Project: Guix
+Project: guix
 
 Name: Urs Liska
 Email: ul@openlilylib.org
@@ -100,7 +100,7 @@ Name: Pjotr Prins
 Email: pjotrprins@gmail.com
 AltEmail: encrypted-HM0jHfDy+E0KEljPCgy+Y2pCeqx8AZbhknruOp2zgG3yeoaW
 Phone: encrypted-alAxtFFPsJ5UhQOnoeDtBC2VGyc=
-Project: GNU Guix
+Project: guix
 
 Name: Christian Grothoff
 Email: grothoff@gnu.org
