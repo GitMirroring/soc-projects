@@ -10,6 +10,20 @@
 #     Mentor  -> Mentor for one or more projects.
 #     Student -> Student participating in SOC under GNU.
 #
+# Useful queries:
+#
+# - Number of essential slots:
+#   recsel soc2020.rec -t Project -p 'Sum(EssentialSlots)'
+#
+# - Number of desired slots:
+#   recsel soc2020.rec -t Project -p 'Sum(DesiredSlots)'
+#
+# - Desired slots vs. mentored students per project:
+#
+#   recsel soc2020.rec -t Student -j Project \
+#   | recsel -G Project_Name \
+#     -p 'Project_Name,Count(Email):Students,Project_DesiredSlots' -U
+#
 # For inquiries about this file please contact summer-of-code@gnu.org.
 
 %rec: Project
@@ -151,6 +165,10 @@ Name: Jose E. Marchesi
 Email: jemarch@gnu.org
 Project: poke
 
+Name: Darshit Shash
+Email: darnir@gnu.org
+Project: wget
+
 Name: Simon Sobisch
 Email: simonsobisch@gnu.org
 Project: gnucobol
@@ -210,4 +228,115 @@ Project: lilypond
 %type: Email email
 %type: Mentor rec Mentor
 %type: Project rec Project
-%confidential: Name Email URL
+
+Name: WolfGangsta
+Email: owendlamb@gmail.com
+Project: lilypond
+Mentor: wl@gnu.org
+Idea: Adopt the SMuFL music font encoding standard
+
+Name: Brice Waegeneire
+Email: brice.wge@gmail.com
+Project: guix
+Mentor: dannym@scratchpost.org
+Idea: Booting via network
+
+Name: Zach Shaftel
+Email: zshaftel@gmail.com
+Project: emacs
+Mentor: rocky@gnu.org
+Idea: Add byte-offset information to Emacs Lisp bytecode
+
+Name: Bruno Casteleiro
+Email: brvnocasteleiro@gmail.com
+Project: social
+Mentor: danielsupernault@gmail.com
+Mentor: up201705417@gmail.com
+Mentor: sor.alexei@meowr.ru
+Idea: Federation in V3
+
+Name: Mason Hock
+Email: masonhock@gmail.com
+Project: lilypond
+Mentor: ul@openlilylib.org
+Idea: Frescobaldi Extensions
+
+Name: Alberto Flores
+Email: albertoefg@gmail.com
+Project: guix
+Mentor: boskovits@gmail.com
+Idea: syntax and semantics of systemd units in the Shepherd
+
+Name: Sachin Singh
+Email: sachinkumarsingh092@gmail.com
+Project: gnuastro
+Mentor: mohammad@akhlaghi.org
+Idea: Image registration wiht the celestial sphere and non-linear
++ warping in Gnuastro
+
+Name: Susanna Di Vita
+Email: susanna.divita.2@gmail.com
+Project: social
+Mentor: rozzin.gsoc@hackerposse.com
+Mentor: up201705417@gmail.com
+Mentor: danielsupernault@gmail.com
+Idea: Implementation of Pleroma API based GNU social Frontend
++ and Pleroma API
+
+Name: Satyam Saxena
+Email: satyamsaxena197@gmail.com
+Project: taler
+Mentor: grothoff@gnu.org
+Mentor: kohlishivam05@gmail.com
+Mentor: stanisci.m@gmail.com
+Idea: Integrate GNU Taler payments with the Pretix ticketing system
+
+Name: Kostasch
+Email: koschasialis@gmail.com
+Project: poke
+Mentor: jemarch@gnu.org
+Idea: Machine interface for GNU poke
+
+Name: Eliseu Amaro
+Email: eliseu.amaro98@gmail.com
+Project: social
+Mentor: danielsupernault@gmail.com
+Mentor: up201705417@gmail.com
+Mentor: rozzin.gsoc@hackerposse.com
+Mentor: sor.alexei@meowr.ru
+Idea: New front-end classic
+
+Name: Xiang Yue
+Email: xiangyue1107@gmail.com
+Project: texmacs
+Mentor: m.gubinelli@gmail.com
+Mentor: sadhen@zoho.com.cn
+Idea: Improved TeXmacs converters
+
+Name: Anurag Aggarwal
+Email: kanurag94@gmail.com
+Project: xaos
+Mentor: zoltan@geogebra.org
+Idea: Support arbitrary precision and export high quality output
+
+Name: Hugo Sales
+Email: HDCS333@gmail.com
+Project: social
+Mentor: up201705417@gmail.com
+Mentor: sor.alexei@meowr.ru
+Idea: V3 Rewrite with Symfony
+
+Name: Heng Yeow TAN
+Email: TanHengYeow@gmail.com
+Project: taler
+Mentor: grothoff@gnu.org
+Mentor: stanisci.m@gmail.com
+Mentor: mschanzenbach@gmail.com
+Mentor: florian@dold.me
+
+Name: suhasks123
+Email: Suhasks123@gmail.com
+Project: wget
+Mentor: darnir@gnu.org
+Idea: wget2 libWARC implementation and integration
+
