@@ -29,6 +29,10 @@
 #   recsel soc2020.rec -t Student -j Project -e 'Selected = "yes"' \
 #   | recsel -G Project_Name -p Email:Student,Project_name:Project
 #
+#   and number of:
+#
+#   ... | recsel -p 'Count(Student)'
+#
 # For inquiries about this file please contact summer-of-code@gnu.org.
 
 %rec: Project
