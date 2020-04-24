@@ -24,6 +24,11 @@
 #   | recsel -G Project_Name \
 #     -p 'Project_Name,Count(Email):Students,Project_DesiredSlots' -U
 #
+# - Selected students per project
+#
+#   recsel soc2020.rec -t Student -j Project -e 'Selected = "yes"' \
+#   | recsel -G Project_Name -p Email:Student,Project_name:Project
+#
 # For inquiries about this file please contact summer-of-code@gnu.org.
 
 %rec: Project
@@ -290,6 +295,7 @@ Mentor: up201705417@gmail.com
 Mentor: danielsupernault@gmail.com
 Idea: Implementation of Pleroma API based GNU social Frontend
 + and Pleroma API
+Selected: yes
 
 Name: Satyam Saxena
 Email: satyamsaxena197@gmail.com
@@ -335,6 +341,7 @@ Project: social
 Mentor: up201705417@gmail.com
 Mentor: sor.alexei@meowr.ru
 Idea: V3 Rewrite with Symfony
+Selected: yes
 
 Name: Heng Yeow TAN
 Email: TanHengYeow@gmail.com
