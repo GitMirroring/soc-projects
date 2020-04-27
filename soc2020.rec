@@ -244,11 +244,12 @@ Project: lilypond
 %type: Mentor rec Mentor
 %type: Project rec Project
 
-Name: WolfGangsta
+Name: Owen Lamb
 Email: owendlamb@gmail.com
 Project: lilypond
 Mentor: wl@gnu.org
 Idea: Adopt the SMuFL music font encoding standard
+Selected: yes
 
 Name: Brice Waegeneire
 Email: brice.wge@gmail.com
