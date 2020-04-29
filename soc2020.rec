@@ -263,6 +263,7 @@ Email: zshaftel@gmail.com
 Project: emacs
 Mentor: rocky@gnu.org
 Idea: Add byte-offset information to Emacs Lisp bytecode
+Selected: yes
 
 Name: Bruno Casteleiro
 Email: brvnocasteleiro@gmail.com
