@@ -1,0 +1,56 @@
+# soc2020.rec - Database for the GNU Summer Of Code.
+#
+#
+# This file contains the list of projects/ideas and mentors that are
+# part of the GNU application for SoC 2018.
+#
+# Types of records stored in this file:
+#
+#     Project -> GNU package participating in the SOC.
+#     Mentor  -> Mentor for one or more projects.
+#     Student -> Student participating in SOC under GNU.
+#
+# Useful queries:
+#
+# - Number of essential slots:
+#   recsel soc2020.rec -t Project -p 'Sum(EssentialSlots)'
+#
+# - Number of desired slots:
+#   recsel soc2020.rec -t Project -p 'Sum(DesiredSlots)'
+#
+# - Desired slots vs. mentored students per project:
+#
+#   recsel soc2020.rec -t Student -j Project \
+#   | recsel -G Project_Name \
+#     -p 'Project_Name,Count(Email):Students,Project_DesiredSlots' -U
+#
+# - Selected students per project
+#
+#   recsel soc2020.rec -t Student -j Project -e 'Selected = "yes"' \
+#   | recsel -G Project_Name -p Email:Student,Project_name:Project
+#
+#   and number of:
+#
+#   ... | recsel -p 'Count(Student)'
+#
+# For inquiries about this file please contact summer-of-code@gnu.org.
+
+%rec: Project
+%key: Name
+%doc: GNU package contributing ideas for the SOC 2014.
+%type: EssentialSlots,DesiredSlots int
+%summary: Name
+%type: When date
+%type: Status enum FOO BAR BAZ
+
+%rec: Mentor
+%key: Email
+%mandatory: Project
+%type: Project rec Project
+%confidential: Phone AltEmail
+
+%rec: Student
+%key: Email
+%type: Email email
+%type: Mentor rec Mentor
+%type: Project rec Project
